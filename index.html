@@ -21,8 +21,8 @@
                                 <span>Total Results (4) </span>
                             </div>
                             <div class="tf-list-grid">
-                                <a href="#list-view" data-id="list-view" class="change-view" title="List View"><i class="fa-solid fa-list"></i></a>
-                                <a href="#grid-view" data-id="grid-view" class="change-view active" title="Grid View"><i class="fa-solid fa-border-all"></i></a>
+                                <a href="#list-view" onclick="listView()" class="list-view" title="List View"><i class="fa-solid fa-list"></i></a>
+                                <a href="#grid-view" onclick="gridView()" class="grid-view active" title="Grid View"><i class="fa-solid fa-border-all"></i></a>
                             </div>
                         </div>
                         <div class="archive_ajax_result tours-grid">
@@ -32,6 +32,7 @@
                                         <a href="">
                                             <img src="assets/img/bg.jpg" alt="">
                                         </a>
+                                        <span class="th-tour-discount">10% Off</span>
                                     </div>
                                     <div class="tourfic-single-right">
                                         <div class="tf_property_block_main_row">
@@ -67,19 +68,12 @@
                                                 </div>
                                             </div>
                                         </div>
-                                        <div class="sr_rooms_table_block">
-                                            <div class="room_details">
-                                                <div class="featuredRooms">
-                                                    <div class="prco-ltr-right-align-helper">
-                                                        <div class="tf-archive-shortdesc">
-                                                            Start and end in Bangkok! With the In-depth Cultural tour Classic Bangkok Mini Adventure lorem ipsum dolor sit amet
-                                                        </div>
-                                                    </div>
-                                                    
-                                                </div>
+                                        <div class="th_rooms_table_block">
+                                            <div class="tf-archive-shortdesc">
+                                                Start and end in Bangkok! With the In-depth Cultural tour Classic Bangkok Mini Adventure lorem ipsum dolor sit amet
                                             </div>
                                         </div>
-                                        <div class="roomNameBottom">
+                                        <div class="th-roomNameBottom">
                                             <div class="tf-room-price">
                                                 From
                                                 <span class="amount"> $181</span> 
@@ -96,7 +90,127 @@
                                 <div class="single-tour-inner">
                                     <div class="tourfic-single-left">
                                         <a href="">
-                                            <img src="assets/img/bg.jpg" alt="">
+                                            <img src="assets/img/bg (2).jpg" alt="">
+                                        </a>
+                                        <span class="th-tour-discount">10% Off</span>
+                                    </div>
+                                    <div class="tourfic-single-right">
+                                        <div class="tf_property_block_main_row">
+                                            <div class="tf_item_main_block">
+                                                <div class="tf-map-link">
+                                                    <span class="tf-d-ib">
+                                                        <i class="fa-solid fa-location-dot"></i>
+                                                        Sigiriya, Colombo
+                                                    </span>
+                                                </div>
+                                                <div class="tf-hotel__title-wrap">
+                                                    <a href="">
+                                                        <h3 class="tourfic_hotel-title">Holiday Inn Dubai Al-Maktoum Airport an
+                                                            IHG hotel</h3>
+                                                    </a>
+                                                </div>
+                                                <div class="tf-hotel__review-wrap">
+                                                    <div class="tf-hotel__review_display_flex">
+                                                        <div class="tf-hotel__review-icon">
+                                                            <i class="fa-solid fa-star"></i>
+                                                            <i class="fa-solid fa-star"></i>
+                                                            <i class="fa-solid fa-star"></i>
+                                                            <i class="fa-solid fa-star"></i>
+                                                            <i class="fa-regular fa-star"></i>
+                                                        </div>
+                                                        <div class="tf-hotel__review-point">
+                                                            4.8 
+                                                        </div>
+                                                        <div class="tf-hotel__review-total">
+                                                            (326 reviews)
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="th_rooms_table_block">
+                                            <div class="tf-archive-shortdesc">
+                                                Start and end in Bangkok! With the In-depth Cultural tour Classic Bangkok Mini Adventure lorem ipsum dolor sit amet
+                                            </div>
+                                        </div>
+                                        <div class="th-roomNameBottom">
+                                            <div class="tf-room-price">
+                                                From
+                                                <span class="amount"> $181</span> 
+                                            </div>
+                                            <div class="tf-room-details-btn-area">
+                                                <a href="" class="tf_button">View Details </a>
+                                            </div>
+                                        </div>
+                                        
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="single-tour-wrap">
+                                <div class="single-tour-inner">
+                                    <div class="tourfic-single-left">
+                                        <a href="">
+                                            <img src="assets/img/room-3-min.jpg" alt="">
+                                        </a>
+                                        <span class="th-tour-discount">10% Off</span>
+                                    </div>
+                                    <div class="tourfic-single-right">
+                                        <div class="tf_property_block_main_row">
+                                            <div class="tf_item_main_block">
+                                                <div class="tf-map-link">
+                                                    <span class="tf-d-ib">
+                                                        <i class="fa-solid fa-location-dot"></i>
+                                                        Sigiriya, Colombo
+                                                    </span>
+                                                </div>
+                                                <div class="tf-hotel__title-wrap">
+                                                    <a href="">
+                                                        <h3 class="tourfic_hotel-title">Holiday Inn Dubai Al-Maktoum Airport an
+                                                            IHG hotel</h3>
+                                                    </a>
+                                                </div>
+                                                <div class="tf-hotel__review-wrap">
+                                                    <div class="tf-hotel__review_display_flex">
+                                                        <div class="tf-hotel__review-icon">
+                                                            <i class="fa-solid fa-star"></i>
+                                                            <i class="fa-solid fa-star"></i>
+                                                            <i class="fa-solid fa-star"></i>
+                                                            <i class="fa-solid fa-star"></i>
+                                                            <i class="fa-regular fa-star"></i>
+                                                        </div>
+                                                        <div class="tf-hotel__review-point">
+                                                            4.8 
+                                                        </div>
+                                                        <div class="tf-hotel__review-total">
+                                                            (326 reviews)
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="th_rooms_table_block">
+                                            <div class="tf-archive-shortdesc">
+                                                Start and end in Bangkok! With the In-depth Cultural tour Classic Bangkok Mini Adventure lorem ipsum dolor sit amet
+                                            </div>
+                                        </div>
+                                        <div class="th-roomNameBottom">
+                                            <div class="tf-room-price">
+                                                From
+                                                <span class="amount"> $181</span> 
+                                            </div>
+                                            <div class="tf-room-details-btn-area">
+                                                <a href="" class="tf_button">View Details </a>
+                                            </div>
+                                        </div>
+                                        
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="single-tour-wrap">
+                                <div class="single-tour-inner">
+                                    <div class="tourfic-single-left">
+                                        <a href="">
+                                            <img src="assets/img/room-4-min.jpg" alt="">
                                         </a>
                                     </div>
                                     <div class="tourfic-single-right">
@@ -133,19 +247,12 @@
                                                 </div>
                                             </div>
                                         </div>
-                                        <div class="sr_rooms_table_block">
-                                            <div class="room_details">
-                                                <div class="featuredRooms">
-                                                    <div class="prco-ltr-right-align-helper">
-                                                        <div class="tf-archive-shortdesc">
-                                                            Start and end in Bangkok! With the In-depth Cultural tour Classic Bangkok Mini Adventure lorem ipsum dolor sit amet
-                                                        </div>
-                                                    </div>
-                                                    
-                                                </div>
+                                        <div class="th_rooms_table_block">
+                                            <div class="tf-archive-shortdesc">
+                                                Start and end in Bangkok! With the In-depth Cultural tour Classic Bangkok Mini Adventure lorem ipsum dolor sit amet
                                             </div>
                                         </div>
-                                        <div class="roomNameBottom">
+                                        <div class="th-roomNameBottom">
                                             <div class="tf-room-price">
                                                 From
                                                 <span class="amount"> $181</span> 
@@ -159,23 +266,97 @@
                                 </div>
                             </div>
                         </div>
+                        <div class="tf-action-bottom th-action-pagination">
+                            <ul class="th-action-pagination-number-box">
+                                <li><a href="">1</a></li>
+                                <li><a href="">2</a></li>
+                                <li><a href="">3</a></li>
+                                <li><a href="">4</a></li>
+                                <li><a href=""><i class="fa-solid fa-angle-right"></i></a></li>
+                            </ul>
+                        </div>
                     </div>
                 </div>
                 <div class="tf-search-right">
                     <div class="tf-room-availablity-wrap">
-                        <ul class="tf-room-availablity">
-                            <li></i><a href=""> <span class="tf-room-availablity"><i class="fa-solid fa-location-dot"></i></span></i>Bangkok</a></li>
-                            <li></i><a href=""> <span class="tf-room-availablity"><i class="fa-solid fa-location-dot"></i></span></i>Bangkok</a></li>
-                            <li></i><a href=""> <span class="tf-room-availablity"><i class="fa-solid fa-location-dot"></i></span></i>Bangkok</a></li>
-                            <li></i><a href=""> <span class="tf-room-availablity"><i class="fa-solid fa-location-dot"></i></span></i>Bangkok</a></li>
-                        </ul>
+                        <form class="tf_booking-widget widget tf-hotel-side-booking">
+                            <div class="tf_form-row">
+                               <label class="tf_label-row">
+                                  <div class="tf_form-inner"> 
+                                    <i class="fas fa-map-marker-alt"></i> 
+                                    <input type="text" required="" id="tf-location" class="" placeholder="Enter Location" value="Kuala Lumpur"> 
+                                    <input type="hidden" name="place" value="kuala-lumpur"> 
+                                </div>
+                               </label>
+                            </div>
+                            <div class="tf_form-row">
+                               <label class="tf_label-row">
+                                  <div class="tf_form-inner">
+                                     <i class="fas fa-user-friends"></i> 
+                                     <select name="adults" id="adults" class="">
+                                        <option value="1">1 Adult</option>
+                                        <option value="2">2 Adults</option>
+                                        <option value="3">3 Adults</option>
+                                        <option value="4">4 Adults</option>
+                                        <option value="5">5 Adults</option>
+                                        <option value="6">6 Adults</option>
+                                        <option value="7">7 Adults</option>
+                                        <option value="8">8 Adults</option>
+                                     </select>
+                                  </div>
+                               </label>
+                            </div>
+                            <div class="tf_form-row">
+                               <label class="tf_label-row">
+                                  <div class="tf_form-inner">
+                                     <i class="fas fa-child"></i> 
+                                     <select name="children" id="children" class="">
+                                        <option value="0">0 Children</option>
+                                        <option value="1">1 Children</option>
+                                        <option value="2">2 Children</option>
+                                        <option value="3">3 Children</option>
+                                        <option value="4">4 Children</option>
+                                        <option value="5">5 Children</option>
+                                        <option value="6">6 Children</option>
+                                        <option value="7">7 Children</option>
+                                        <option value="8">8 Children</option>
+                                     </select>
+                                  </div>
+                               </label>
+                            </div>
+                            <div class="tf_form-row">
+                               <label class="tf_label-row">
+                                  <div class="tf_form-inner">
+                                     <i class="fas fa-couch"></i> 
+                                     <select name="room" id="room" class="">
+                                        <option value="1">1 Room</option>
+                                        <option value="2">2 Rooms</option>
+                                        <option value="3">3 Rooms</option>
+                                        <option value="4">4 Rooms</option>
+                                        <option value="5">5 Rooms</option>
+                                        <option value="6">6 Rooms</option>
+                                        <option value="7">7 Rooms</option>
+                                        <option value="8">8 Rooms</option>
+                                     </select>
+                                  </div>
+                               </label>
+                            </div>
+                            <div class="tf_booking-dates">
+                               <div class="tf_form-row">
+                                  <label class="tf_label-row">
+                                     <div class="tf_form-inner"> <i class="far fa-calendar-alt"></i> <input type="text" name="check-in-out-date" id="check-in-out-date" onkeypress="return false;" placeholder="Select Date" required="" value="" class="flatpickr-input" readonly="readonly"> </div>
+                                  </label>
+                               </div>
+                            </div>
+                            <div class="tf_form-row"> <input type="hidden" name="type" value="tf_hotel" class="tf-post-type"> <button class="tf_button tf-submit btn-styled" type="submit">Check Availability</button> </div>
+                         </form>
                     </div>
                     <div class="th-room-related">
                         <div class="th-room-related-inner">
                             <div class="th-room-related-heading">
                                 <h3>You May Also Like</h3>
                             </div>
-                            <div class="single-th-room-related-box-wrap">
+                            <a href="#" class="single-th-room-related-box-wrap">
                                 <div class="th-room-related-box">
                                     <div class="th-room-related-box-img">
                                         <img src="assets/img/related-room.jpg" alt="">
@@ -190,21 +371,112 @@
                                                 <span class="amount"> $181</span> 
                                             </div>
                                             <div class="th-room-related-review">
-                                                <span><i class="fa-regular fa-star"></i></span>(326 reviews)
+                                                <span><i class="fa-regular fa-star"></i></span>(26 reviews)
                                             </div>
                                         </div>
                                     </div>
                                 </div>
+                            </a>
+                            <a href="#" class="single-th-room-related-box-wrap">
+                                <div class="th-room-related-box">
+                                    <div class="th-room-related-box-img">
+                                        <img src="assets/img/related-room-2.jpg" alt="">
+                                    </div>
+                                    <div class="th-room-related-box-content">
+                                        <div class="th-room-related-box-heading">
+                                            <h4>Holiday Dubai Maktoum Airport IHG hotel</h4>
+                                        </div>
+                                        <div class="th-room-related-box-info">
+                                            <div class="tf-room-price">
+                                                From
+                                                <span class="amount"> $181</span> 
+                                            </div>
+                                            <div class="th-room-related-review">
+                                                <span><i class="fa-regular fa-star"></i></span>(26 reviews)
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </a>
+                            <a href="#" class="single-th-room-related-box-wrap">
+                                <div class="th-room-related-box">
+                                    <div class="th-room-related-box-img">
+                                        <img src="assets/img/related-room-3.jpg" alt="">
+                                    </div>
+                                    <div class="th-room-related-box-content">
+                                        <div class="th-room-related-box-heading">
+                                            <h4>Holiday Dubai Maktoum Airport IHG hotel</h4>
+                                        </div>
+                                        <div class="th-room-related-box-info">
+                                            <div class="tf-room-price">
+                                                From
+                                                <span class="amount"> $181</span> 
+                                            </div>
+                                            <div class="th-room-related-review">
+                                                <span><i class="fa-regular fa-star"></i></span>(26 reviews)
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="th-book-now-ad-wrap">
+                        <div class="th-book-now-ad-inner">
+                            <div class="th-book-now-sub-title">
+                                <h6>Happy Holiday</h6> 
+                            </div>
+                            <div class="th-book-now-title">
+                                <h4>Stay & Enjoy</h4>
+                            </div>
+                            <div class="th-book-now-desc">
+                                15% off on all booking
+                            </div>
+                            <div class="th-book-now-btn">
+                                <a href="">Book Now <span class="th-book-now-btn"><i class="fa-solid fa-arrow-right"></i></span></a>
                             </div>
                         </div>
                     </div>
+                </div>
+            </div>
+        </div>
+    </div>
 
+    
+    <div class="th-upcoming-tour-wrapper">
+        <div class="tf-container">
+            <div class="th-upcoming-tour-heading-wrap">
+                <h2>Upcoming Tour</h2>
+            </div>
+            <div class="th-upcoming-tour-box-wrap">
+                <div class="th-upcoming-tour-box">
+                    <div class="th-upcoming-tour-box-img">
+                        <img src="assets/img/upcoming-tour-box-img.jpg" alt="">
+                        <div class="th-upcoming-tour-room-price tf-room-price">
+                            From
+                            <span class="amount"> $181</span> 
+                        </div>
+                    </div>
+                    <div class="th-upcoming-tour-box-desc">
+                        <div class="tf-map-link">
+                            <span class="tf-d-ib">
+                                <i class="fa-solid fa-location-dot"></i>
+                                Sigiriya, Colombo
+                            </span>
+                        </div>
+                        <div class="tf-hotel__title-wrap">
+                            <a href="">
+                                <h3 class="tourfic_hotel-title">Holiday Inn Dubai Al-Maktoum Airport an
+                                    IHG hotel</h3>
+                            </a>
+                        </div>
+                    </div>
                 </div>
             </div>
         </div>
     </div>
 
 
-    
+    <script src="assets/js/main.js"></script>
 </body>
 </html>
