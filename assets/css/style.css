@@ -267,7 +267,7 @@ span.th-tour-discount {
 }
 
 .tf-hotel__review-wrap {
-    margin-top: 10px;
+    margin-top: 14px;
 }
 
 .tf-room-availablity-wrap {
@@ -530,4 +530,21 @@ button, input, select, textarea {
     left: 0;
     bottom: 0;
     padding: 17px 22px;
+}
+.th-upcoming-tour-box-wrap {
+    display: flex;
+    margin: 0 -12px;
+}
+
+.th-upcoming-tour-box-img img {
+    width: 100%;
+}
+
+.th-upcoming-tour-box-single {
+    margin: 0 12px;
+}
+
+h3.tourfic_hotel-title {
+    font-size: 22px;
+    line-height: 30px;
 }
