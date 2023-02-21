@@ -1,0 +1,22 @@
+{
+  "name": "tourfic-demo",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "compile:sass" : "node-sass sass/main.scss assets/css/style.css -w"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/the-sohan/tourfic-demo.git"
+  },
+  "author": "sohan",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/the-sohan/tourfic-demo/issues"
+  },
+  "homepage": "https://github.com/the-sohan/tourfic-demo#readme",
+  "devDependencies": {
+    "node-sass": "^8.0.0"
+  }
+}
