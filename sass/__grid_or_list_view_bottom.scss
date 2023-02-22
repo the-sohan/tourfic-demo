@@ -1,0 +1,24 @@
+// Grid or List Tour box Pagination
+ul.th-action-pagination-number-box li {
+    display: inline-block;
+}
+
+ul.th-action-pagination-number-box li a {
+    display: inline-block;
+    background-color: #fff;
+    padding: 14px 19px;
+    font-size: 14px;
+    line-height: 17px;
+    font-weight: 700;
+    border-radius: 5px;
+    margin-right: 5px;
+}
+
+.th-action-pagination {
+    margin-top: 30px;
+}
+
+ul.th-action-pagination-number-box li a:hover {
+    background-color: #0E3DD8;
+    color: #fff;
+}

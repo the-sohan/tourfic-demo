@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- FONTAWESOME CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.1/css/all.min.css">
+
+    <link rel="stylesheet" href="assets/css/style.css">
+
+    <title>Single Tour Details - Tourfic Demo</title>
+</head>
+<body>
+
+    <div class="tf-main-wrapper">
+        <div class="tf-container">
+            <div class="tf-tour-details-top">
+                <div class="tf-single-tour-details-top-left">
+                    <div class="tf-single-tour-details-top-heading-box">
+                        <h3 class="tf-single-tour-details-top-heading">Classic Bangkok Mini Adventure</h3>
+                    </div>
+                    <div class="tf-single-tour-details-top-location">
+                        <div class="tf-map-link">
+                            <a href="#tour-map">
+                                <span class="tf-d-ib">
+                                    <i class="fa-solid fa-location-dot"></i>
+                                    Sigiriya, Colombo
+                                </span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="tf-single-tour-details-top-right">
+                    <div class="tf-single-tour-details-top-icon-wrap">
+                        <div class="tf-wishlist">
+                            <span class="single-tour-wish-bt"><i class="fa-regular fa-heart"></i></span> 
+                        </div>
+                        <div class="tf-social-share"> 
+                            <span class="single-tour-wish-bt"><i class="fa-solid fa-share-nodes"></i></span> 
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+            <div class="th-grid">
+                <div class="tf-tour-details-wrap">
+                    <div class="tf-tour-details-gallery-wrap">
+                        <div class="tf-tour-details-gallery-box">
+                            <div class="tf-tour-details-img">
+                                <div id="tour-details-img-1" class="tf-tour-details-tab-content" style="display: block;">
+                                    <img src="./assets/img/tour-details-img-1-min.jpg" alt="">
+                                </div>
+                                
+                                <div id="tour-details-img-2" class="tf-tour-details-tab-content" style="display: none;">
+                                    <img src="./assets/img/tour-details-img-2-min.jpg" alt="">
+                                </div>
+                                
+                                <div id="tour-details-img-3" class="tf-tour-details-tab-content" style="display: none;">
+                                    <img src="./assets/img/tour-details-img-3-min.jpg" alt="">
+                                </div>
+                            </div>
+                            <div class="tf-tour-details-img-tab">
+                                <span class="tf-tour-details-img-tab-links" onclick="openImgTabContent(event, 'tour-details-img-1')"><img src="./assets/img/tour-details-img-tab-1-min.jpg" alt="" style="display: block;"></span>
+                                <span class="tf-tour-details-img-tab-links" onclick="openImgTabContent(event, 'tour-details-img-2')"><img src="./assets/img/tour-details-img-tab-2-min.jpg" alt=""></span>
+                                <span class="tf-tour-details-img-tab-links" onclick="openImgTabContent(event, 'tour-details-img-3')"><img src="./assets/img/tour-details-img-tab-3-min.jpg" alt=""></span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="tf-tour-info-wrap">
+                        <div class="tf-tour-info-box tf-b-s">
+                            <div class="tf-tour-info-left">
+                                <ul class="tf-tour-info-meta-list">
+                                    <li><span class="info-meta-left-icon"><img src="assets/img/tour-details-info-icon-1.svg" alt=""></span>4 days</li>
+                                    <li><span class="info-meta-left-icon"><img src="assets/img/tour-details-info-icon-2.svg" alt=""></span>From 2 to 20 people</li>
+                                    <li><span class="info-meta-left-icon"><img src="assets/img/tour-details-info-icon-3.svg" alt=""></span>Full refund before 25 days</li>
+                                </ul>
+                            </div>
+                            <div class="tf-tour-info-middle">
+                                <ul class="tf-tour-price-tab"> 
+                                    <li id="adult"class="active"><span class="tf-tour-price-tab-icon"><i class="fa-solid fa-user"></i></span> Adult</li>
+                                    <li id="child"><span class="tf-tour-price-tab-icon"><i class="fa-solid fa-child"></i></span> Child</li>
+                                    <li id="infant"><span class="tf-tour-price-tab-icon"><i class="fa-solid fa-baby"></i></span> Infant</li> 
+                                </ul>
+                            </div>
+                            <div class="tf-tour-info-right">
+                                <div class="tf-tour-pricing"> 
+                                    <div class="tf-price adult-price "> 
+                                        $634.00
+                                    </div> 
+                                    <div class="tf-price child-price tf-d-n"> 
+                                        $350.00
+                                    </div> 
+                                    <div class="tf-price infant-price tf-d-n"> 
+                                        $100.00
+                                    </div> 
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="tf-tour-description-wrap">
+                        <div class="tf-tour-description-heading">
+                            <h4>Description</h4>
+                        </div>
+                        <div class="tf-tour-description">
+                            <p>Start and end in Bangkok! With the In-depth Cultural tour Classic Bangkok Mini Adventure, lorem ipsum dolor sit amet consectetuer adipiscing elit sed diam nonummy nibh euismod tincidunt ut laoreet dolore magna aliquam erat volutpat. Ut wisi enim ad minim veniam, quis nostrud exerci tation ullamcorper suscipit lobortis nisl ut aliquip ex ea commodo consequat. Duis autem vel eum iriure dolor in hendrerit in vulputate velit esse molestie consequat </p>
+                            <p>vel illum dolore eu feugiat nulla facilisis at vero eros et accumsan et iusto odio dignissim qui blandit praesent luptatum zzril delenit augue duis dolore te feugait nulla facilisi.</p>
+                        </div>
+                        
+                    </div>
+                    <div class="tf-tour-icon-box-wrap tf-mb-70">
+                        <div class="tf-tour-icon-boxs tf-d-flex tf-f-w-100">
+                            <div class="tf-tour-icon-box-single tf-b-s">
+                                <div class="tf-tour-icon-box-inner tf-d-flex">
+                                    <div class="tf-tour-single-box-icon">
+                                        <i class="fa-regular fa-clock"></i>
+                                    </div>
+                                    <div class="tf-tour-icon-box-info">
+                                        <h5>Duration</h5>
+                                        <span>3 days</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="tf-tour-icon-box-single tf-b-s">
+                                <div class="tf-tour-icon-box-inner tf-d-flex">
+                                    <div class="tf-tour-single-box-icon">
+                                        <i class="fa-regular fa-clock"></i>
+                                    </div>
+                                    <div class="tf-tour-icon-box-info">
+                                        <h5>Tour Type</h5>
+                                        <span>3 days</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="tf-tour-icon-box-single tf-b-s">
+                                <div class="tf-tour-icon-box-inner tf-d-flex">
+                                    <div class="tf-tour-single-box-icon">
+                                        <i class="fa-regular fa-clock"></i>
+                                    </div>
+                                    <div class="tf-tour-icon-box-info">
+                                        <h5>Group Size Size</h5>
+                                        <span>3 days</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="tf-tour-icon-box-single tf-b-s">
+                                <div class="tf-tour-icon-box-inner tf-d-flex">
+                                    <div class="tf-tour-single-box-icon">
+                                        <i class="fa-regular fa-clock"></i>
+                                    </div>
+                                    <div class="tf-tour-icon-box-info">
+                                        <h5>Language</h5>
+                                        <span>3 days</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="tf-tour-highlights-wrap tf-mb-70">
+                        <div class="tf-tour-highlights-inner tf-b-s tf-d-flex">
+                            <div class="tf-tour-highlights-img">
+                                <img src="assets/img/img_single_tour_1.svg" alt="">
+                            </div>
+                            <div class="tf-tour-highlights-content">
+                                <div class="tf-tour-highlights-heading">
+                                    <h4>Highlights</h4>
+                                </div>
+                                <div class="tf-tour-highlights-desc">
+                                    <ul class="tf-list-item">
+                                        <li><span class="tf-list-item-icon"><i class="fa-regular fa-circle-check"></i></span> Includes accommodation in a hotel as well as flights, an expert guide, transport. </li>
+                                        <li><span class="tf-list-item-icon"><i class="fa-regular fa-circle-check"></i></span> Sullamcorper suscipit lobortis nisl ut aliquip ex ea commodo consequat.</li>
+                                        <li><span class="tf-list-item-icon"><i class="fa-regular fa-circle-check"></i></span> Meugiat nulla facilisis at vero eros et accumsan et iusto odio</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="tf-tour-inc-exc-wrap">
+                        <div class="tf-tour-inc-exc-inner tf-d-flex tf-f-w-100">
+                            <div class="tf-inculde-section tf-b-s">
+                                <h5>Included</h5>
+                                <ul class="tf-list-item">
+                                    <li><span class="tf-list-item-icon"><i class="fa-regular fa-circle-check"></i></span> Accommodation </li>
+                                    <li><span class="tf-list-item-icon"><i class="fa-regular fa-circle-check"></i></span> Guide</li>
+                                    <li><span class="tf-list-item-icon"><i class="fa-regular fa-circle-check"></i></span> COVID-19 Health & Safety Measures</li>
+                                    <li><span class="tf-list-item-icon"><i class="fa-regular fa-circle-check"></i></span> Meals</li>
+                                    <li><span class="tf-list-item-icon"><i class="fa-regular fa-circle-check"></i></span> Transport</li>
+                                </ul>  
+                            </div>
+                            <div class="tf-inculde-section tf-b-s">
+                                <h5>Excluded</h5>
+                                <ul class="tf-list-item">
+                                    <li><span class="tf-list-item-icon"><i class="fa-regular fa-circle-check"></i></span> Insurance</li>
+                                    <li><span class="tf-list-item-icon"><i class="fa-regular fa-circle-check"></i></span> Additional Services</li>
+                                </ul> 
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="th-sidebar">
+                    gsdfg
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

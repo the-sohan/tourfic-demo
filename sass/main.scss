@@ -1,3 +1,6 @@
-h1, h2, h3, h4 {
-    color: aqua;
-}
+@import '__base';
+@import '__grid_or_list_view_top';
+@import '__grid_or_list_view';
+@import '__grid_or_list_view_bottom';
+@import '__sidebar';
+@import '__upcoming_tour';

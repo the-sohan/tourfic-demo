@@ -1,0 +1,20 @@
+// Grid or List Tour box Pagination
+.tf-action-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 5px;
+}
+
+.tf-list-grid a {
+    background-color: #fff;
+    padding: 10px 15px;
+    display: inline-block;
+    border-radius: 5px;
+    margin: 0 2px;
+}
+
+a.grid-view.active, a.list-view.active {
+    background-color: #0E3DD8;
+    color: #fff;
+}

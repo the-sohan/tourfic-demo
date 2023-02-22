@@ -1,0 +1,186 @@
+// Grid or List Tour box 
+
+
+.archive_ajax_result {
+    display: flex;
+    flex-wrap: wrap;
+    margin: 0 -12px;
+}
+
+.single-tour-wrap {
+    margin: 12px 0;
+}
+
+.single-tour-wrap * {
+    transition: all .3s ease-out;
+}
+
+.archive_ajax_result.tours-grid .single-tour-wrap {
+    width: 50%;
+    flex: 0 0 50%;
+}
+
+.archive_ajax_result .single-tour-inner{
+    display: flex;
+    background-color: #fff;
+    border-radius: 5px;
+    overflow: hidden;
+    clear: both;
+    box-sizing: border-box;
+    height: 100%;
+    max-width: 100%;
+    margin: 12px 12px;
+    align-items: center;
+}
+
+.archive_ajax_result.tours-grid .single-tour-inner {
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: flex-start;
+}
+
+.archive_ajax_result .tourfic-single-left {
+    position: relative;
+    height: 100%;
+    width: 311px;
+    align-items: flex-start;
+    flex-grow: 0;
+    flex-shrink: 0;
+}
+
+.archive_ajax_result.tours-grid .tourfic-single-left {
+    height: auto;
+}
+
+.archive_ajax_result.tours-grid .tourfic-single-left {
+    width: 100%;
+}
+
+.tourfic-single-left a {
+    display: block;
+    height: 100%;
+    width: 100%;
+}
+
+.tourfic-single-left img {
+    width: 100%;
+    -o-object-fit: cover;
+    object-fit: cover;
+    border-radius: 4px;
+    height: 100%;
+    width: 100%;
+}
+
+span.th-tour-discount {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    background-color: #fff;
+    border-radius: 100px;
+    padding: 0px 15px;
+    font-size: 12px;
+    font-weight: 600;
+    color: #060D1C;
+}
+
+.tourfic-single-right {
+    padding: 15px 30px;
+}
+
+.tours-grid .tourfic-single-right {
+    padding: 0;
+}
+
+.tf_property_block_main_row {
+    color: #686E7A;
+    padding-bottom: 15px;
+}
+
+.th_rooms_table_block {
+    padding-bottom: 20px;
+}
+
+
+
+.tf-map-link i {
+    color: #0E3DD8;
+}
+
+
+.tourfic_hotel-title {
+    font-size: 22px;
+    line-height: 30px;
+}
+
+.tf-hotel__title-wrap a:hover h3{
+    color: #0E3DD8;
+}
+.tf-hotel__title-wrap a {
+    color: #060D1C;
+}
+
+.th-roomNameBottom {
+    display: flex;
+    justify-content: space-between;
+    border-top: 1px solid #EAEFF3;
+    padding-top: 27px;
+}
+
+
+
+.tours-grid .th-roomNameBottom {
+    padding: 26px 30px 15px 30px;
+}
+
+.tours-grid .th_rooms_table_block {
+    padding: 0px 30px 20px 30px;
+}
+
+.tours-grid .tf_property_block_main_row {
+    padding: 5px 30px 15px 30px;
+}
+
+.tf-map-link {
+    margin-bottom: 10px;
+}
+
+.tf-room-price {
+    font-size: 14px;
+}
+
+.tf-room-price span.amount {
+    font-size: 20px;
+    color: #0E3DD8;
+    font-weight: 500;
+}
+
+.tf-room-details-btn-area .tf_button {
+    color: #0E3DD8;
+    font-size: 14px;
+    font-weight: 500;
+    background-color: #0e3dd81c;
+    padding: 10px 24px;
+    border-radius: 5px;
+}
+
+.tf-room-details-btn-area .tf_button:hover {
+    background-color: #0E3DD8;
+    color: #fff;
+}
+
+.tf-hotel__review-wrap .tf-hotel__review-icon {
+    color: #0E3DD8;
+    margin-right: 15px;
+}
+
+.tf-hotel__review_display_flex {
+    display: flex;
+}
+
+.tf-hotel__review-point {
+    margin-right: 5px;
+}
+
+.tf-hotel__review-wrap {
+    margin-top: 14px;
+}

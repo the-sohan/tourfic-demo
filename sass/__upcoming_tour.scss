@@ -1,0 +1,42 @@
+
+/* Upcoming Tour CSS */
+.th-upcoming-tour-wrapper {
+    margin-bottom: 100px;
+}
+
+.th-upcoming-tour-heading-wrap {
+    text-align: center;
+    margin-bottom: 55px;
+}
+
+.th-upcoming-tour-heading-wrap h2 {
+    font-size: 40px;
+}
+
+.th-upcoming-tour-box-img {
+    position: relative;
+    height: 301px;
+    border-radius: 5px;
+    overflow: hidden;
+    margin-bottom: 25px;
+}
+
+.th-upcoming-tour-room-price {
+    background-color: #fff;
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    padding: 17px 22px;
+}
+.th-upcoming-tour-box-wrap {
+    display: flex;
+    margin: 0 -12px;
+}
+
+.th-upcoming-tour-box-img img {
+    width: 100%;
+}
+
+.th-upcoming-tour-box-single {
+    margin: 0 12px;
+}
