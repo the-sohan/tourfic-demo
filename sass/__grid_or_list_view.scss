@@ -99,12 +99,15 @@ span.th-tour-discount {
     padding-bottom: 20px;
 }
 
-
-
-.tf-map-link i {
-    color: #0E3DD8;
+.tf-map-link {
+    a {
+        color: $color_body;
+    }
+    
+    i {
+        color: $color_blue;
+    }
 }
-
 
 .tourfic_hotel-title {
     font-size: 22px;

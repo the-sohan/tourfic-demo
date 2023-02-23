@@ -3,11 +3,11 @@ body {
     font-family: 'Jost', sans-serif;
     font-size: 16px;
     line-height: 1.63em;
-    background-color: #EBF0F4;
-    color: #686E7A;
     font-weight: 400;
     overflow-x: hidden;
 }
+
+
 
 @import url('https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600;700&display=swap');
 
@@ -30,7 +30,6 @@ a:active {
 }
 
 h1, h2, h3, h4, h5, h6 {
-    color: #060D1C;
     font-weight: 500;
 }
 
@@ -96,8 +95,14 @@ select {
 .tf-jcc {
     justify-content: center;
 }
+.tf-jce {
+    justify-content: end;
+}
 .tf-jcsb {
     justify-content: space-between;
+}
+.tf-aim {
+    align-items: center;
 }
 .tf-f-w-100 > *{
     width: 100%;
@@ -128,4 +133,27 @@ select {
     display: grid;
     grid-template-columns: 66.66% 33.34%;
     grid-gap: 25px;
+}
+
+// Color
+$color_blue : #0E3DD8;
+$color_body : #686E7A;
+$color_black : #060D1C;
+$color_off_white : #F3F7FA;
+
+body {
+    background-color: #EBF0F4;
+    color: $color_body;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    color: $color_black;
+}
+
+.color_blue {
+    color: $color_blue;
+}
+
+.color_black {
+    color: $color_black;
 }

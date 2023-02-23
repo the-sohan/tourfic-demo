@@ -3,8 +3,6 @@ body {
   font-family: 'Jost', sans-serif;
   font-size: 16px;
   line-height: 1.63em;
-  background-color: #EBF0F4;
-  color: #686E7A;
   font-weight: 400;
   overflow-x: hidden; }
 
@@ -24,7 +22,6 @@ a:active {
   color: inherit; }
 
 h1, h2, h3, h4, h5, h6 {
-  color: #060D1C;
   font-weight: 500; }
 
 h1 {
@@ -77,8 +74,14 @@ select {
 .tf-jcc {
   justify-content: center; }
 
+.tf-jce {
+  justify-content: end; }
+
 .tf-jcsb {
   justify-content: space-between; }
+
+.tf-aim {
+  align-items: center; }
 
 .tf-f-w-100 > * {
   width: 100%; }
@@ -104,6 +107,19 @@ select {
   display: grid;
   grid-template-columns: 66.66% 33.34%;
   grid-gap: 25px; }
+
+body {
+  background-color: #EBF0F4;
+  color: #686E7A; }
+
+h1, h2, h3, h4, h5, h6 {
+  color: #060D1C; }
+
+.color_blue {
+  color: #0E3DD8; }
+
+.color_black {
+  color: #060D1C; }
 
 .tf-action-top {
   display: flex;
@@ -203,6 +219,9 @@ span.th-tour-discount {
 
 .th_rooms_table_block {
   padding-bottom: 20px; }
+
+.tf-map-link a {
+  color: #686E7A; }
 
 .tf-map-link i {
   color: #0E3DD8; }
@@ -460,3 +479,88 @@ a.check-avaiblity-btn:hover {
         left: 0;
         bottom: 0;
         padding: 17px 22px; }
+
+.tf-tour-details-top {
+  margin-bottom: 22px; }
+  .tf-tour-details-top .tf-single-tour-details-top-heading-box {
+    margin-bottom: 15px; }
+  .tf-tour-details-top .tf-single-tour-details-top-icon-wrap {
+    gap: 10px; }
+
+.tf-tour-info-wrap {
+  margin-top: 30px;
+  margin-bottom: 40px; }
+  .tf-tour-info-wrap .tf-tour-info-left {
+    width: 30%; }
+    .tf-tour-info-wrap .tf-tour-info-left ul.tf-tour-info-meta-list li {
+      position: relative;
+      padding-left: 28px;
+      margin: 2px 0; }
+      .tf-tour-info-wrap .tf-tour-info-left ul.tf-tour-info-meta-list li span {
+        position: absolute;
+        left: 0; }
+  .tf-tour-info-wrap .tf-tour-info-middle {
+    width: 40%;
+    text-align: center; }
+    .tf-tour-info-wrap .tf-tour-info-middle ul.tf-tour-price-tab li {
+      display: inline-block;
+      height: 60px;
+      width: 50px;
+      border-radius: 5px;
+      border: 1px solid #E3E6F0;
+      box-shadow: 0px 9px 12px 0 #0E132305;
+      font-size: 12px;
+      margin: 0 2px;
+      cursor: pointer;
+      color: #060D1C;
+      font-weight: 500; }
+      .tf-tour-info-wrap .tf-tour-info-middle ul.tf-tour-price-tab li span {
+        display: block;
+        color: #0E3DD8;
+        font-size: 14px;
+        line-height: 1em;
+        margin-top: 12px;
+        margin-bottom: 2px; }
+    .tf-tour-info-wrap .tf-tour-info-middle ul.tf-tour-price-tab li.current {
+      background-color: #F3F7FA; }
+  .tf-tour-info-wrap .tf-tour-info-right {
+    width: 30%;
+    text-align: right; }
+    .tf-tour-info-wrap .tf-tour-info-right .tf-price {
+      font-size: 26px;
+      font-weight: 500;
+      color: #060D1C;
+      margin-bottom: 5px; }
+
+.tf-tour-description-wrap {
+  margin-bottom: 40px; }
+  .tf-tour-description-wrap .tf-tour-description-heading {
+    margin-bottom: 20px; }
+  .tf-tour-description-wrap .tf-tour-description p:first-child {
+    margin-bottom: 22px; }
+
+.tf-tour-icon-box-wrap .tf-tour-icon-boxs {
+  gap: 23px; }
+
+.tf-tour-icon-box-wrap .tf-tour-icon-box-single {
+  padding: 12px 20px; }
+
+.tf-tour-icon-box-wrap .tf-tour-single-box-icon {
+  font-size: 16px;
+  margin-right: 10px; }
+
+.tf-tour-highlights-wrap .tf-tour-highlights-inner {
+  padding: 40px 40px 40px 50px; }
+
+.tf-tour-highlights-wrap .tf-tour-highlights-img {
+  margin-right: 40px;
+  width: 51px; }
+
+.tf-tour-highlights-wrap .tf-tour-highlights-content .tf-tour-highlights-heading {
+  margin-bottom: 21px; }
+
+.tf-tour-highlights-wrap .tf-tour-highlights-content .tf-list-item li {
+  margin: 2px 0px; }
+  .tf-tour-highlights-wrap .tf-tour-highlights-content .tf-list-item li .tf-list-item-icon {
+    color: #0E3DD8;
+    margin-right: 5px; }

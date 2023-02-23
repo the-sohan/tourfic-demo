@@ -15,7 +15,7 @@
 
     <div class="tf-main-wrapper">
         <div class="tf-container">
-            <div class="tf-tour-details-top">
+            <div class="tf-tour-details-top tf-d-flex tf-jcsb">
                 <div class="tf-single-tour-details-top-left">
                     <div class="tf-single-tour-details-top-heading-box">
                         <h3 class="tf-single-tour-details-top-heading">Classic Bangkok Mini Adventure</h3>
@@ -32,7 +32,7 @@
                     </div>
                 </div>
                 <div class="tf-single-tour-details-top-right">
-                    <div class="tf-single-tour-details-top-icon-wrap">
+                    <div class="tf-single-tour-details-top-icon-wrap tf-d-flex">
                         <div class="tf-wishlist">
                             <span class="single-tour-wish-bt"><i class="fa-regular fa-heart"></i></span> 
                         </div>
@@ -59,16 +59,22 @@
                                 <div id="tour-details-img-3" class="tf-tour-details-tab-content" style="display: none;">
                                     <img src="./assets/img/tour-details-img-3-min.jpg" alt="">
                                 </div>
+                                
+                                <div id="tour-details-img-4" class="tf-tour-details-tab-content" style="display: none;">
+                                    <img src="./assets/img/tour-details-img-4-min.jpg" alt="">
+                                </div>
                             </div>
                             <div class="tf-tour-details-img-tab">
-                                <span class="tf-tour-details-img-tab-links" onclick="openImgTabContent(event, 'tour-details-img-1')"><img src="./assets/img/tour-details-img-tab-1-min.jpg" alt="" style="display: block;"></span>
+                                <span class="tf-tour-details-img-tab-links active" id="defaultOpen" onclick="openImgTabContent(event, 'tour-details-img-1')"><img src="./assets/img/tour-details-img-tab-1-min.jpg" alt=""></span>
                                 <span class="tf-tour-details-img-tab-links" onclick="openImgTabContent(event, 'tour-details-img-2')"><img src="./assets/img/tour-details-img-tab-2-min.jpg" alt=""></span>
                                 <span class="tf-tour-details-img-tab-links" onclick="openImgTabContent(event, 'tour-details-img-3')"><img src="./assets/img/tour-details-img-tab-3-min.jpg" alt=""></span>
+                                <span class="tf-tour-details-img-tab-links" onclick="openImgTabContent(event, 'tour-details-img-4')"><img src="./assets/img/tour-details-img-tab-4-min.jpg" alt=""></span>
+                                <span class="tf-tour-details-img-see-more"><a href=""></a><img src="./assets/img/tour-details-img-tab-4-min.jpg" alt=""></span>
                             </div>
                         </div>
                     </div>
                     <div class="tf-tour-info-wrap">
-                        <div class="tf-tour-info-box tf-b-s">
+                        <div class="tf-tour-info-box tf-b-s tf-d-flex tf-jcsb tf-aim">
                             <div class="tf-tour-info-left">
                                 <ul class="tf-tour-info-meta-list">
                                     <li><span class="info-meta-left-icon"><img src="assets/img/tour-details-info-icon-1.svg" alt=""></span>4 days</li>
@@ -78,13 +84,14 @@
                             </div>
                             <div class="tf-tour-info-middle">
                                 <ul class="tf-tour-price-tab"> 
-                                    <li id="adult"class="active"><span class="tf-tour-price-tab-icon"><i class="fa-solid fa-user"></i></span> Adult</li>
+                                    <li id="adult"class="current"><span class="tf-tour-price-tab-icon"><i class="fa-solid fa-user"></i></span> Adult</li>
                                     <li id="child"><span class="tf-tour-price-tab-icon"><i class="fa-solid fa-child"></i></span> Child</li>
                                     <li id="infant"><span class="tf-tour-price-tab-icon"><i class="fa-solid fa-baby"></i></span> Infant</li> 
                                 </ul>
                             </div>
                             <div class="tf-tour-info-right">
                                 <div class="tf-tour-pricing"> 
+                                    From,
                                     <div class="tf-price adult-price "> 
                                         $634.00
                                     </div> 
@@ -94,6 +101,7 @@
                                     <div class="tf-price infant-price tf-d-n"> 
                                         $100.00
                                     </div> 
+                                    <span class="color_black">Per Person</span>
                                 </div>
                             </div>
                         </div>
@@ -116,7 +124,7 @@
                                         <i class="fa-regular fa-clock"></i>
                                     </div>
                                     <div class="tf-tour-icon-box-info">
-                                        <h5>Duration</h5>
+                                        <h6>Duration</h6>
                                         <span>3 days</span>
                                     </div>
                                 </div>
@@ -127,8 +135,8 @@
                                         <i class="fa-regular fa-clock"></i>
                                     </div>
                                     <div class="tf-tour-icon-box-info">
-                                        <h5>Tour Type</h5>
-                                        <span>3 days</span>
+                                        <h6>Tour Type</h6>
+                                        <span>Continuous</span>
                                     </div>
                                 </div>
                             </div>
@@ -138,8 +146,8 @@
                                         <i class="fa-regular fa-clock"></i>
                                     </div>
                                     <div class="tf-tour-icon-box-info">
-                                        <h5>Group Size Size</h5>
-                                        <span>3 days</span>
+                                        <h6>Group Size</h6>
+                                        <span>10 Person</span>
                                     </div>
                                 </div>
                             </div>
@@ -149,8 +157,8 @@
                                         <i class="fa-regular fa-clock"></i>
                                     </div>
                                     <div class="tf-tour-icon-box-info">
-                                        <h5>Language</h5>
-                                        <span>3 days</span>
+                                        <h6>Language</h6>
+                                        <span>English, Arabic</span>
                                     </div>
                                 </div>
                             </div>
@@ -175,7 +183,7 @@
                             </div>
                         </div>
                     </div>
-                    <div class="tf-tour-inc-exc-wrap">
+                    <div class="tf-tour-inc-exc-wrap tf-mb-70">
                         <div class="tf-tour-inc-exc-inner tf-d-flex tf-f-w-100">
                             <div class="tf-inculde-section tf-b-s">
                                 <h5>Included</h5>
@@ -196,9 +204,70 @@
                             </div>
                         </div>
                     </div>
+
+                    <style>
+                        .tf-accordion {
+                          background-color: #eee;
+                          color: #444;
+                          cursor: pointer;
+                          padding: 18px;
+                          width: 100%;
+                          border: none;
+                          text-align: left;
+                          outline: none;
+                          font-size: 15px;
+                          transition: 0.4s;
+                        }
+                        
+                        .active, .accordion:hover {
+                          background-color: #ccc;
+                        }
+                        
+                        .tf-panel {
+                          padding: 0 18px;
+                          background-color: white;
+                          max-height: 0;
+                          overflow: hidden;
+                          transition: max-height 0.2s ease-out;
+                        }
+                        </style>
+
+
+                    <div class="tf-tour-itinerary-content-wrap tf-b-s tf-mb-70">
+                        <div class="tf-tour-itinerary-inner">
+                            <button class="tf-accordion"><span class="tf-accordion-icon"><i class="fa-solid fa-circle"></i></span> <span class="accordion-btn-text">Day 1 -</span>  Arrive in Zurich, Switzerland</button>
+                            <div class="tf-panel">
+                                <div class="tf-panel-inner tf-d-flex">
+                                    <div class="tf-panel-img">
+                                        <img src="assets/img/tf-panel-img-1-min.jpg" alt="">
+                                    </div>
+                                    <div class="tf-panel-text">
+                                       Mollis et id phasellus aliquet metus massa vitae natoque euismod, ridiculus dapibus facilisis nascetur tincidunt accumsan blandit bibendum, magnis ad commodo mattis congue sollicitudin senectus tristique. Natoque conubia tristique sapien praesent sed augue a commodo sagittis porta.
+                                    </div>
+                                </div>
+                                <div class="tf-panel-bottom-info">
+                                    <ul class="tf-panel-bottom-info-list">
+                                        <li><span class="info-meta-left-icon"><img src="assets/img/tour-details-info-icon-1.svg" alt=""></span>4 days</li>
+                                        <li><span class="info-meta-left-icon"><img src="assets/img/tour-details-info-icon-2.svg" alt=""></span>From 2 to 20 people</li>
+                                        <li><span class="info-meta-left-icon"><img src="assets/img/tour-details-info-icon-3.svg" alt=""></span>Full refund before 25 days</li>
+                                    </ul>
+                                </div>
+                            </div>
+
+                            <button class="tf-accordion"><span class="tf-accordion-icon"><i class="fa-solid fa-circle"></i></span> <span class="accordion-btn-text">Day 1 -</span>  Arrive in Zurich, Switzerland</button>
+                            <div class="tf-panel">
+                                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+                            </div>
+
+                            <button class="tf-accordion"><span class="tf-accordion-icon"><i class="fa-solid fa-circle"></i></span> <span class="accordion-btn-text">Day 1 -</span>  Arrive in Zurich, Switzerland</button>
+                            <div class="tf-panel">
+                                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+                            </div>
+                        </div>
+                    </div>
                 </div>
                 <div class="th-sidebar">
-                    gsdfg
+                    Sidebar
                 </div>
             </div>
         </div>

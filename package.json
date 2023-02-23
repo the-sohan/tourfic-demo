@@ -15,7 +15,7 @@
   "bugs": {
     "url": "https://github.com/the-sohan/tourfic-demo/issues"
   },
-  "homepage": "https://github.com/the-sohan/tourfic-demo#readme",
+  "homepage": "https://github.com/the-sohan/tourfic-demo/index.html",
   "devDependencies": {
     "node-sass": "^8.0.0"
   }
