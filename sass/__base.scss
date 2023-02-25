@@ -1,15 +1,16 @@
 // Base CSSs
+@import url('https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600;700&display=swap');
+
+$font : 'Jost', sans-serif;
+
 body {
-    font-family: 'Jost', sans-serif;
+    font-family: $font;
     font-size: 16px;
     line-height: 1.63em;
     font-weight: 400;
     overflow-x: hidden;
 }
 
-
-
-@import url('https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600;700&display=swap');
 
 * {
     padding: 0;
@@ -36,15 +37,12 @@ h1, h2, h3, h4, h5, h6 {
 h1 {
     font-size: 50px;
 }
-
 h2 {
     font-size: 40px;
 }
-
 h3 {
     font-size: 36px;
 }
-
 h4 {
     font-size: 30px;
 }
@@ -52,32 +50,26 @@ h4 {
 h5 {
     font-size: 24px;
 }
-
 h6 {
     font-size: 20px;
 }
-
 img {
     max-width: 100%;
 }
-
 input[type=text]:focus, select:focus {
     border: none;
     outline: 0;
 }
-
 button, input, select, textarea {
-    font-family: 'Jost', sans-serif;
+    font-family: $font;
     font-size: 14px;
     color: #686E7A;
 }
-
 select {
 	appearance: none;
 	padding-left: 5px;
 	margin-left: -8px;
 }
-
 .tf-d-ib {
     display: inline-block;
 }
@@ -85,7 +77,6 @@ select {
 .tf-d-n {
     display: none;
 }
-
 .tf-d-flex {
     display: flex;
 }
@@ -107,53 +98,25 @@ select {
 .tf-f-w-100 > *{
     width: 100%;
 }
-
 .tf-b-s {
     box-shadow: 0px 13px 30px #E0E8EE;
     background-color: #fff;
     border-radius: 5px;
     padding: 20px 30px;
 }
-
 .tf-mb-70 {
     margin-bottom: 70px;
 }
-
 .tf-main-wrapper {
     margin: 90px 0;
 }
-
 .tf-container {
     margin: 0 auto;
     padding: 0 15px;
     max-width: 1220px;
 }
-
 .th-grid {
     display: grid;
     grid-template-columns: 66.66% 33.34%;
     grid-gap: 25px;
-}
-
-// Color
-$color_blue : #0E3DD8;
-$color_body : #686E7A;
-$color_black : #060D1C;
-$color_off_white : #F3F7FA;
-
-body {
-    background-color: #EBF0F4;
-    color: $color_body;
-}
-
-h1, h2, h3, h4, h5, h6 {
-    color: $color_black;
-}
-
-.color_blue {
-    color: $color_blue;
-}
-
-.color_black {
-    color: $color_black;
 }

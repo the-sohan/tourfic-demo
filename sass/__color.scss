@@ -1,0 +1,30 @@
+
+// Color
+$color_blue : #0E3DD8;
+$color_body : #686E7A;
+$color_black : #060D1C;
+$color_white : #ffffff;
+$color_off_white : #F3F7FA;
+$color_border : #EAEFF3;
+
+body {
+    background-color: #EBF0F4;
+    color: $color_body;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    color: $color_black;
+}
+
+.color_blue {
+    color: $color_blue;
+}
+
+.color_black {
+    color: $color_black;
+}
+
+.color_white {
+    color: $color_white;
+}
+

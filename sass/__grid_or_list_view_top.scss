@@ -7,7 +7,7 @@
 }
 
 .tf-list-grid a {
-    background-color: #fff;
+    background-color: $color_white;
     padding: 10px 15px;
     display: inline-block;
     border-radius: 5px;
@@ -15,6 +15,6 @@
 }
 
 a.grid-view.active, a.list-view.active {
-    background-color: #0E3DD8;
-    color: #fff;
+    background-color: $color_blue;
+    color: $color_white;
 }

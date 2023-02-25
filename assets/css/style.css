@@ -1,6 +1,6 @@
 @import url("https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600;700&display=swap");
 body {
-  font-family: 'Jost', sans-serif;
+  font-family: "Jost", sans-serif;
   font-size: 16px;
   line-height: 1.63em;
   font-weight: 400;
@@ -50,7 +50,7 @@ input[type=text]:focus, select:focus {
   outline: 0; }
 
 button, input, select, textarea {
-  font-family: 'Jost', sans-serif;
+  font-family: "Jost", sans-serif;
   font-size: 14px;
   color: #686E7A; }
 
@@ -121,6 +121,9 @@ h1, h2, h3, h4, h5, h6 {
 .color_black {
   color: #060D1C; }
 
+.color_white {
+  color: #ffffff; }
+
 .tf-action-top {
   display: flex;
   align-items: center;
@@ -128,7 +131,7 @@ h1, h2, h3, h4, h5, h6 {
   margin-bottom: 5px; }
 
 .tf-list-grid a {
-  background-color: #fff;
+  background-color: #ffffff;
   padding: 10px 15px;
   display: inline-block;
   border-radius: 5px;
@@ -136,163 +139,135 @@ h1, h2, h3, h4, h5, h6 {
 
 a.grid-view.active, a.list-view.active {
   background-color: #0E3DD8;
-  color: #fff; }
+  color: #ffffff; }
 
 .archive_ajax_result {
   display: flex;
   flex-wrap: wrap;
   margin: 0 -12px; }
+  .archive_ajax_result .single-tour-wrap {
+    margin: 12px 0; }
+    .archive_ajax_result .single-tour-wrap * {
+      transition: all .3s ease-out; }
+    .archive_ajax_result .single-tour-wrap .single-tour-inner {
+      display: flex;
+      background-color: #ffffff;
+      border-radius: 5px;
+      overflow: hidden;
+      clear: both;
+      box-sizing: border-box;
+      height: 100%;
+      max-width: 100%;
+      margin: 12px 12px;
+      align-items: center; }
 
-.single-tour-wrap {
-  margin: 12px 0; }
-
-.single-tour-wrap * {
-  transition: all .3s ease-out; }
-
-.archive_ajax_result.tours-grid .single-tour-wrap {
-  width: 50%;
-  flex: 0 0 50%; }
-
-.archive_ajax_result .single-tour-inner {
-  display: flex;
-  background-color: #fff;
-  border-radius: 5px;
-  overflow: hidden;
-  clear: both;
-  box-sizing: border-box;
-  height: 100%;
-  max-width: 100%;
-  margin: 12px 12px;
-  align-items: center; }
-
-.archive_ajax_result.tours-grid .single-tour-inner {
-  flex-direction: row;
-  flex-wrap: wrap;
-  align-items: flex-start; }
-
-.archive_ajax_result .tourfic-single-left {
+.tourfic-single-left {
   position: relative;
   height: 100%;
   width: 311px;
   align-items: flex-start;
   flex-grow: 0;
   flex-shrink: 0; }
-
-.archive_ajax_result.tours-grid .tourfic-single-left {
-  height: auto; }
-
-.archive_ajax_result.tours-grid .tourfic-single-left {
-  width: 100%; }
-
-.tourfic-single-left a {
-  display: block;
-  height: 100%;
-  width: 100%; }
-
-.tourfic-single-left img {
-  -o-object-fit: cover;
-  object-fit: cover;
-  border-radius: 4px;
-  height: 100%;
-  width: 100%; }
-
-span.th-tour-discount {
-  position: absolute;
-  top: 20px;
-  left: 20px;
-  background-color: #fff;
-  border-radius: 100px;
-  padding: 0px 15px;
-  font-size: 12px;
-  font-weight: 600;
-  color: #060D1C; }
+  .tourfic-single-left a {
+    display: block;
+    height: 100%;
+    width: 100%; }
+  .tourfic-single-left img {
+    -o-object-fit: cover;
+    object-fit: cover;
+    border-radius: 4px;
+    height: 100%;
+    width: 100%; }
+  .tourfic-single-left span.th-tour-discount {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    background-color: #ffffff;
+    border-radius: 100px;
+    padding: 0px 15px;
+    font-size: 12px;
+    font-weight: 600;
+    color: #060D1C; }
 
 .tourfic-single-right {
   padding: 15px 30px; }
-
-.tours-grid .tourfic-single-right {
-  padding: 0; }
-
-.tf_property_block_main_row {
-  color: #686E7A;
-  padding-bottom: 15px; }
-
-.th_rooms_table_block {
-  padding-bottom: 20px; }
-
-.tf-map-link a {
-  color: #686E7A; }
-
-.tf-map-link i {
-  color: #0E3DD8; }
-
-.tourfic_hotel-title {
-  font-size: 22px;
-  line-height: 30px; }
-
-.tf-hotel__title-wrap a:hover h3 {
-  color: #0E3DD8; }
-
-.tf-hotel__title-wrap a {
-  color: #060D1C; }
+  .tourfic-single-right .tf_property_block_main_row {
+    padding-bottom: 15px; }
+  .tourfic-single-right .th_rooms_table_block {
+    padding-bottom: 20px; }
+  .tourfic-single-right .tf-map-link {
+    margin-bottom: 10px; }
+    .tourfic-single-right .tf-map-link a {
+      color: #686E7A; }
+    .tourfic-single-right .tf-map-link i {
+      color: #0E3DD8; }
+  .tourfic-single-right .tf-hotel__title-wrap a {
+    color: #060D1C; }
+  .tourfic-single-right .tf-hotel__title-wrap .tourfic_hotel-title {
+    font-size: 22px;
+    line-height: 30px; }
+  .tourfic-single-right .tf-hotel__title-wrap a:hover .tourfic_hotel-title {
+    color: #0E3DD8; }
+  .tourfic-single-right .tf-hotel__review-wrap {
+    margin-top: 14px; }
+    .tourfic-single-right .tf-hotel__review-wrap .tf-hotel__review_display_flex {
+      display: flex; }
+    .tourfic-single-right .tf-hotel__review-wrap .tf-hotel__review-icon {
+      color: #0E3DD8;
+      margin-right: 15px; }
+    .tourfic-single-right .tf-hotel__review-wrap .tf-hotel__review-point {
+      margin-right: 5px; }
 
 .th-roomNameBottom {
   display: flex;
   justify-content: space-between;
   border-top: 1px solid #EAEFF3;
   padding-top: 27px; }
+  .th-roomNameBottom .tf-room-price {
+    font-size: 14px; }
+  .th-roomNameBottom .tf-room-price span.amount {
+    font-size: 20px;
+    color: #0E3DD8;
+    font-weight: 500; }
+  .th-roomNameBottom .tf-room-details-btn-area .tf_button {
+    color: #0E3DD8;
+    font-size: 14px;
+    font-weight: 500;
+    background-color: #0e3dd81c;
+    padding: 10px 24px;
+    border-radius: 5px; }
+  .th-roomNameBottom .tf-room-details-btn-area .tf_button:hover {
+    background-color: #0E3DD8;
+    color: #ffffff; }
 
-.tours-grid .th-roomNameBottom {
-  padding: 26px 30px 15px 30px; }
+.archive_ajax_result.tours-grid .single-tour-wrap {
+  width: 50%;
+  flex: 0 0 50%; }
 
-.tours-grid .th_rooms_table_block {
-  padding: 0px 30px 20px 30px; }
+.archive_ajax_result.tours-grid .single-tour-inner {
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: flex-start; }
 
-.tours-grid .tf_property_block_main_row {
-  padding: 5px 30px 15px 30px; }
+.archive_ajax_result.tours-grid .tourfic-single-left {
+  height: auto;
+  width: 100%; }
 
-.tf-map-link {
-  margin-bottom: 10px; }
-
-.tf-room-price {
-  font-size: 14px; }
-
-.tf-room-price span.amount {
-  font-size: 20px;
-  color: #0E3DD8;
-  font-weight: 500; }
-
-.tf-room-details-btn-area .tf_button {
-  color: #0E3DD8;
-  font-size: 14px;
-  font-weight: 500;
-  background-color: #0e3dd81c;
-  padding: 10px 24px;
-  border-radius: 5px; }
-
-.tf-room-details-btn-area .tf_button:hover {
-  background-color: #0E3DD8;
-  color: #fff; }
-
-.tf-hotel__review-wrap .tf-hotel__review-icon {
-  color: #0E3DD8;
-  margin-right: 15px; }
-
-.tf-hotel__review_display_flex {
-  display: flex; }
-
-.tf-hotel__review-point {
-  margin-right: 5px; }
-
-.tf-hotel__review-wrap {
-  margin-top: 14px; }
+.archive_ajax_result.tours-grid .tourfic-single-right {
+  padding: 0; }
+  .archive_ajax_result.tours-grid .tourfic-single-right .tf_property_block_main_row {
+    padding: 5px 30px 15px 30px; }
+  .archive_ajax_result.tours-grid .tourfic-single-right .th_rooms_table_block {
+    padding: 0px 30px 20px 30px; }
+  .archive_ajax_result.tours-grid .tourfic-single-right .th-roomNameBottom {
+    padding: 26px 30px 15px 30px; }
 
 ul.th-action-pagination-number-box li {
   display: inline-block; }
 
 ul.th-action-pagination-number-box li a {
   display: inline-block;
-  background-color: #fff;
+  background-color: #ffffff;
   padding: 14px 19px;
   font-size: 14px;
   line-height: 17px;
@@ -305,10 +280,10 @@ ul.th-action-pagination-number-box li a {
 
 ul.th-action-pagination-number-box li a:hover {
   background-color: #0E3DD8;
-  color: #fff; }
+  color: #ffffff; }
 
 .tf-room-availablity-wrap {
-  background-color: #fff;
+  background-color: #ffffff;
   padding: 30px;
   border-radius: 5px; }
 
@@ -328,7 +303,7 @@ ul.th-action-pagination-number-box li a:hover {
   position: relative;
   display: grid;
   padding: 0 0 0 0;
-  background: #fff;
+  background: #ffffff;
   grid-template-columns: 38px auto;
   align-items: center;
   justify-items: center; }
@@ -351,7 +326,7 @@ ul.th-action-pagination-number-box li a:hover {
   font-size: inherit; }
 
 a.check-avaiblity-btn {
-  color: #fff;
+  color: #ffffff;
   background-color: #0E3DD8;
   padding: 14px;
   display: block;
@@ -372,11 +347,11 @@ a.check-avaiblity-btn:hover {
   background-color: #0E3DD8;
   border: 0;
   border-radius: 5px;
-  color: #fff;
+  color: #ffffff;
   font-weight: 600; }
 
 .th-room-related-inner {
-  background-color: #fff;
+  background-color: #ffffff;
   border-radius: 5px;
   margin-top: 24px;
   padding: 20px 25px; }
@@ -474,7 +449,7 @@ a.check-avaiblity-btn:hover {
         height: 100%;
         width: 100%; }
       .th-upcoming-tour-wrapper .th-upcoming-tour-box-wrap .th-upcoming-tour-box-img .th-upcoming-tour-room-price {
-        background-color: #fff;
+        background-color: #ffffff;
         position: absolute;
         left: 0;
         bottom: 0;
@@ -507,7 +482,7 @@ a.check-avaiblity-btn:hover {
       height: 60px;
       width: 50px;
       border-radius: 5px;
-      border: 1px solid #E3E6F0;
+      border: 1px solid #EAEFF3;
       box-shadow: 0px 9px 12px 0 #0E132305;
       font-size: 12px;
       margin: 0 2px;
