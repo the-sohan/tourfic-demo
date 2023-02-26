@@ -1,0 +1,49 @@
+
+@media (min-width: 768px) and (max-width: 991px) { 
+    // Sidebar: Room Availablity Form
+    .tf-room-availablity-wrap {
+        padding: 20px;
+    }
+
+    .th-room-related-inner {
+        padding: 15px 20px;
+        margin-top: 15px;
+
+        .th-room-related-heading h3 {
+            font-size: 20px;
+            padding-bottom: 15px;
+            margin-bottom: 20px;
+        }
+        .single-th-room-related-box-wrap {
+            padding-bottom: 14px;
+            margin-bottom: 20px;
+        }
+
+        .th-room-related-box {
+            flex-direction: column;
+
+            .th-room-related-box-img, .th-room-related-box-content {
+                width: 100%;
+                margin: 0;
+            }
+            .th-room-related-box-heading h4 {
+                font-size: 16px;
+                margin-bottom: 5px;
+            }
+        }
+    }
+
+    .th-book-now-ad-wrap {
+        .th-book-now-ad-inner {
+            padding: 30px;
+        }
+        .th-book-now-title h4 {
+            font-size: 30px;
+            margin-bottom: 18px;
+        }
+        .th-book-now-desc {
+            margin-bottom: 10px;
+        }
+    }
+
+}

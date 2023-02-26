@@ -110,10 +110,6 @@ select {
   grid-gap: 2%;
   max-width: 100%; }
 
-@media (min-width: 768px) and (max-width: 991px) {
-  .tf-container {
-    padding: 0 35px; } }
-
 body {
   background-color: #EBF0F4;
   color: #686E7A; }
@@ -268,11 +264,6 @@ a.grid-view.active, a.list-view.active {
   .archive_ajax_result.tours-grid .tourfic-single-right .th-roomNameBottom {
     padding: 26px 30px 15px 30px; }
 
-@media (min-width: 768px) and (max-width: 991px) {
-  .archive_ajax_result.tours-grid .single-tour-wrap {
-    flex: 100%;
-    margin: -12px 0; } }
-
 ul.th-action-pagination-number-box li {
   display: inline-block; }
   ul.th-action-pagination-number-box li a {
@@ -295,74 +286,65 @@ ul.th-action-pagination-number-box li {
   background-color: #ffffff;
   padding: 30px;
   border-radius: 5px; }
-
-.tf_booking-widget > div {
-  background-color: #F3F7FA;
-  padding-left: 6px;
-  margin-bottom: 15px;
-  border-radius: 5px;
-  font-size: 14px; }
-
-.tf_booking-widget div:last-child {
-  background-color: transparent;
-  padding-left: 0;
-  margin-bottom: 0; }
-
-.tf-hotel-side-booking .tf_form-inner {
-  position: relative;
-  display: grid;
-  padding: 0 0 0 0;
-  background: #ffffff;
-  grid-template-columns: 38px auto;
-  align-items: center;
-  justify-items: center; }
-
-.tf_form-inner input[type=text], .tf_form-inner input[type=date], .tf_form-inner select {
-  width: 100%;
-  background: transparent;
-  border: 0;
-  box-shadow: none;
-  height: 45px;
-  font-size: inherit;
-  outline: none; }
-
-.tf-hotel-side-booking .tf_booking-dates .tf_form-inner {
-  grid-template-columns: 100%; }
-
-.tf_booking-dates input[type="date"] {
-  background-color: #F3F7FA;
-  border-radius: 5px;
-  display: flex;
-  flex-flow: row-reverse;
-  padding: 8px;
-  height: auto;
-  gap: 10px;
-  padding-left: 12px; }
-
-a.check-avaiblity-btn {
-  color: #ffffff;
-  background-color: #0E3DD8;
-  padding: 14px;
-  display: block;
-  text-align: center;
-  border-radius: 5px;
-  margin-top: 15px;
-  font-weight: 600; }
-
-a.check-avaiblity-btn:hover {
-  background-color: #0e3dd81c;
-  color: #0E3DD8; }
-
-.tf_booking-widget .tf_form-row .tf_button {
-  padding: 15px 20px;
-  width: 100%;
-  font-size: 16px;
-  cursor: pointer;
-  background-color: #0E3DD8;
-  border: 0;
-  border-radius: 5px;
-  color: #ffffff;
-  font-weight: 600; }
+  .tf-room-availablity-wrap .tf_booking-widget > div {
+    background-color: #F3F7FA;
+    padding-left: 6px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    font-size: 14px; }
+  .tf-room-availablity-wrap .tf_booking-widget div:last-child {
+    background-color: transparent;
+    padding-left: 0;
+    margin-bottom: 0; }
+  .tf-room-availablity-wrap .tf-hotel-side-booking .tf_form-inner {
+    position: relative;
+    display: grid;
+    padding: 0 0 0 0;
+    background: #ffffff;
+    grid-template-columns: 38px auto;
+    align-items: center;
+    justify-items: center; }
+  .tf-room-availablity-wrap .tf_form-inner input[type=text], .tf-room-availablity-wrap .tf_form-inner input[type=date], .tf-room-availablity-wrap .tf_form-inner select {
+    width: 100%;
+    background: transparent;
+    border: 0;
+    box-shadow: none;
+    height: 45px;
+    font-size: inherit;
+    outline: none; }
+  .tf-room-availablity-wrap .tf-hotel-side-booking .tf_booking-dates .tf_form-inner {
+    grid-template-columns: 100%; }
+  .tf-room-availablity-wrap .tf_booking-dates input[type="date"] {
+    background-color: #F3F7FA;
+    border-radius: 5px;
+    display: flex;
+    flex-flow: row-reverse;
+    padding: 8px;
+    height: auto;
+    gap: 10px;
+    padding-left: 12px; }
+  .tf-room-availablity-wrap a.check-avaiblity-btn {
+    color: #ffffff;
+    background-color: #0E3DD8;
+    padding: 14px;
+    display: block;
+    text-align: center;
+    border-radius: 5px;
+    margin-top: 15px;
+    font-weight: 600; }
+  .tf-room-availablity-wrap a.check-avaiblity-btn:hover {
+    background-color: #0e3dd81c;
+    color: #0E3DD8; }
+  .tf-room-availablity-wrap .tf_booking-widget .tf_form-row .tf_button {
+    padding: 15px 20px;
+    width: 100%;
+    font-size: 16px;
+    cursor: pointer;
+    background-color: #0E3DD8;
+    border: 0;
+    border-radius: 5px;
+    color: #ffffff;
+    font-weight: 600; }
 
 .th-room-related-inner {
   background-color: #ffffff;
@@ -629,3 +611,53 @@ a.check-avaiblity-btn:hover {
     color: #060D1C; }
   .tf-tour-itinerary-content-wrap .tf-panel .tf-panel-bottom-info-list .info-meta-left-icon {
     margin-right: 10px; }
+
+@media (min-width: 768px) and (max-width: 991px) {
+  .tf-container {
+    padding: 0 35px; } }
+
+@media (min-width: 768px) and (max-width: 991px) {
+  .archive_ajax_result .single-tour-wrap {
+    margin: 10px 0; }
+    .archive_ajax_result .single-tour-wrap .single-tour-inner {
+      flex-direction: column;
+      margin-bottom: 0px; }
+      .archive_ajax_result .single-tour-wrap .single-tour-inner .tourfic-single-left {
+        width: 100%;
+        height: auto; }
+      .archive_ajax_result .single-tour-wrap .single-tour-inner .tourfic-single-right {
+        padding-top: 28px; }
+        .archive_ajax_result .single-tour-wrap .single-tour-inner .tourfic-single-right .tf_property_block_main_row {
+          padding-top: 0; }
+  .archive_ajax_result.tours-grid .single-tour-wrap {
+    flex: 100%;
+    margin: 10px 0; } }
+
+@media (min-width: 768px) and (max-width: 991px) {
+  .tf-room-availablity-wrap {
+    padding: 20px; }
+  .th-room-related-inner {
+    padding: 15px 20px;
+    margin-top: 15px; }
+    .th-room-related-inner .th-room-related-heading h3 {
+      font-size: 20px;
+      padding-bottom: 15px;
+      margin-bottom: 20px; }
+    .th-room-related-inner .single-th-room-related-box-wrap {
+      padding-bottom: 14px;
+      margin-bottom: 20px; }
+    .th-room-related-inner .th-room-related-box {
+      flex-direction: column; }
+      .th-room-related-inner .th-room-related-box .th-room-related-box-img, .th-room-related-inner .th-room-related-box .th-room-related-box-content {
+        width: 100%;
+        margin: 0; }
+      .th-room-related-inner .th-room-related-box .th-room-related-box-heading h4 {
+        font-size: 16px;
+        margin-bottom: 5px; }
+  .th-book-now-ad-wrap .th-book-now-ad-inner {
+    padding: 30px; }
+  .th-book-now-ad-wrap .th-book-now-title h4 {
+    font-size: 30px;
+    margin-bottom: 18px; }
+  .th-book-now-ad-wrap .th-book-now-desc {
+    margin-bottom: 10px; } }

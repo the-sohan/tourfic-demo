@@ -3,8 +3,28 @@
         // display: none;
     }
 
+    .archive_ajax_result .single-tour-wrap {
+        margin: 10px 0;
+        .single-tour-inner{
+            flex-direction: column;
+            margin-bottom: 0px;
+
+            .tourfic-single-left {
+                width: 100%;
+                height: auto;
+            }
+            .tourfic-single-right {
+                padding-top: 28px;
+                .tf_property_block_main_row {
+                    padding-top: 0;
+                }
+            }
+        }
+    }
+
     .archive_ajax_result.tours-grid .single-tour-wrap {
         flex: 100%;
-        margin: -12px 0;
+        margin: 10px 0;
     }
+
 }

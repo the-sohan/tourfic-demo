@@ -1,10 +1,13 @@
 @import '__base';
-@import '__base_responsive';
 @import '__color';
 @import '__grid_or_list_view_top';
 @import '__grid_or_list_view';
-@import '__grid_or_list_view_responsive';
 @import '__grid_or_list_view_bottom';
 @import '__sidebar';
 @import '__upcoming_tour';
 @import '__tour_details';
+
+
+@import '__base_responsive';
+@import '__grid_or_list_view_responsive';
+@import '__sidebar_responsive';

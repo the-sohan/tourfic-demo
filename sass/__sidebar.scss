@@ -6,85 +6,84 @@
         background-color: $color_white;
         padding: 30px;
         border-radius: 5px;
-    }
 
-    .tf_booking-widget > div {
-        background-color: $color_off_white;
-        padding-left: 6px;
-        margin-bottom: 15px;
-        border-radius: 5px;
-        font-size: 14px;
-    }
-
-    .tf_booking-widget div:last-child {
-        background-color: transparent;
-        padding-left: 0;
-        margin-bottom: 0;
-    }
-
-    .tf-hotel-side-booking .tf_form-inner {
-        position: relative;
-        display: grid;
-        padding: 0 0 0 0;
-        background: $color_white;
-        grid-template-columns: 38px auto;
-        align-items: center;
-        justify-items: center;
-    }
-
-    .tf_form-inner {
-        input[type=text], input[type=date], select {
-            width: 100%;
-            background: transparent;
-            border: 0;
-            box-shadow: none;
-            height: 45px;
-            font-size: inherit;
-            outline: none;
+        .tf_booking-widget > div {
+            background-color: $color_off_white;
+            padding-left: 6px;
+            margin-bottom: 15px;
+            border-radius: 5px;
+            font-size: 14px;
         }
-    }
 
-    .tf-hotel-side-booking .tf_booking-dates .tf_form-inner {
-        grid-template-columns: 100%;
-    }
+        .tf_booking-widget div:last-child {
+            background-color: transparent;
+            padding-left: 0;
+            margin-bottom: 0;
+        }
 
-    .tf_booking-dates input[type="date"] {
-        background-color: #F3F7FA;
-        border-radius: 5px;
-        display: flex;
-        flex-flow: row-reverse;
-        padding: 8px;
-        height: auto;
-        gap: 10px;
-        padding-left: 12px;
-    }
+        .tf-hotel-side-booking .tf_form-inner {
+            position: relative;
+            display: grid;
+            padding: 0 0 0 0;
+            background: $color_white;
+            grid-template-columns: 38px auto;
+            align-items: center;
+            justify-items: center;
+        }
 
-    a.check-avaiblity-btn {
-        color: $color_white;
-        background-color: $color_blue;
-        padding: 14px;
-        display: block;
-        text-align: center;
-        border-radius: 5px;
-        margin-top: 15px;
-        font-weight: 600;
-    }
-    a.check-avaiblity-btn:hover {
-        background-color: #0e3dd81c;
-        color: $color_blue;
-    }
-    .tf_booking-widget .tf_form-row .tf_button {
-        padding: 15px 20px;
-        width: 100%;
-        font-size: 16px;
-        cursor: pointer;
-        background-color: $color_blue;
-        border: 0;
-        border-radius: 5px;
-        color: $color_white;
-        font-weight: 600;
-    }
+        .tf_form-inner {
+            input[type=text], input[type=date], select {
+                width: 100%;
+                background: transparent;
+                border: 0;
+                box-shadow: none;
+                height: 45px;
+                font-size: inherit;
+                outline: none;
+            }
+        }
 
+        .tf-hotel-side-booking .tf_booking-dates .tf_form-inner {
+            grid-template-columns: 100%;
+        }
+
+        .tf_booking-dates input[type="date"] {
+            background-color: #F3F7FA;
+            border-radius: 5px;
+            display: flex;
+            flex-flow: row-reverse;
+            padding: 8px;
+            height: auto;
+            gap: 10px;
+            padding-left: 12px;
+        }
+
+        a.check-avaiblity-btn {
+            color: $color_white;
+            background-color: $color_blue;
+            padding: 14px;
+            display: block;
+            text-align: center;
+            border-radius: 5px;
+            margin-top: 15px;
+            font-weight: 600;
+        }
+        a.check-avaiblity-btn:hover {
+            background-color: #0e3dd81c;
+            color: $color_blue;
+        }
+        .tf_booking-widget .tf_form-row .tf_button {
+            padding: 15px 20px;
+            width: 100%;
+            font-size: 16px;
+            cursor: pointer;
+            background-color: $color_blue;
+            border: 0;
+            border-radius: 5px;
+            color: $color_white;
+            font-weight: 600;
+    }
+}
     // Sidebar: Related Room Post
     .th-room-related-inner {
         background-color: $color_white;
