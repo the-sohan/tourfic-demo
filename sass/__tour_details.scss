@@ -92,14 +92,15 @@
 .tf-tour-icon-box-wrap {
 
     .tf-tour-icon-boxs {
-        gap: 23px;
+        gap: 22px;
     }
     .tf-tour-icon-box-single {
         padding: 12px 20px;
     }
     .tf-tour-single-box-icon {
-        font-size: 16px;
+        font-size: 18px;
         margin-right: 10px;
+        color: $color_blue;
     }
 }
 
@@ -112,21 +113,91 @@
         width: 51px;
     }
     .tf-tour-highlights-content {
-        .tf-tour-highlights-heading {
-            margin-bottom: 21px;
+        
+
+        
+    }
+}
+.tf-list-item {
+    margin-top: 21px;
+
+    li {
+        margin: 2px 0px ;
+
+        .tf-list-item-icon {
+            color: $color_blue;
+            margin-right: 5px;
+        }
+    }
+}
+
+.tf-tour-inc-exc-inner {
+    gap: 24px;
+}
+
+.tf-tour-itinerary-content-wrap {
+    .tf-tour-itinerary-inner {
+        padding: 10px 30px;
+    }
+    .tf-tour-itinerary-heading{
+        margin-bottom: 25px;
+    }
+
+    .tf-accordion:first-child {
+        border: none;
+    }
+
+    .tf-accordion {
+        cursor: pointer;
+        width: 100%;
+        border: none;
+        text-align: left;
+        outline: none;
+        font-size: 18px;
+        font-weight: 600;
+        background-color: transparent;
+        display: flex;
+        align-items: center;
+
+        
+
+        .tf-accordion-icon i{
+            font-size: 8px;
+            border: 1px solid $color_blue;
+            padding: 5px;
+            border-radius: 50%;
+            color: transparent;
+            display: block;
+        }
+        .accordion-btn-text {
+            margin-left: 15px;
+            margin-right: 6px;
+            color: $color_blue;
         }
 
-        .tf-list-item {
+    }
 
-            li {
-                margin: 2px 0px ;
-
-                .tf-list-item-icon {
-                    color: $color_blue;
-                    margin-right: 5px;
-                }
-            }
+    .tf-accordion.active {
+        .tf-accordion-icon i{
+            color: $color_blue;
         }
+    }
+
+    .tf-accordion-box {
+        border-bottom: 1px solid #EBF0F4;
+        padding: 18px 0;
+    }
+    
+    .tf-accordion-box:last-child {
+        border: none;
+    }
+      
+    .tf-panel {
+        padding: 0 18px;
+        background-color: white;
+        max-height: 0;
+        overflow: hidden;
+        transition: max-height 0.5s ease-out;
     }
 }
 
