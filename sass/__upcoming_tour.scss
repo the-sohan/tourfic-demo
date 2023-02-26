@@ -34,20 +34,27 @@
                 left: 0;
                 bottom: 0;
                 padding: 17px 22px;
+                font-size:14px;
+
+                .amount {
+                    font-size: 20px;
+                    font-weight: 500;
+                    color: $color_blue;
+                }
             }
         }
         .tf-upcoming-tour-box-desc {
             .tf-map-link i {
                 color: $color_blue;
             }
-            .tourfic_hotel-title {
+            .tf-up-tour-title {
                 font-size: 22px;
                 margin-top: 10px;
                 :hover {
                     color: $color_blue;
                 }
             }
-            .tourfic_hotel-title:hover {
+            .tf-up-tour-title:hover {
                 color: $color_blue;
             }
         }

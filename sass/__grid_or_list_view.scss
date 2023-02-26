@@ -1,16 +1,16 @@
 // Grid or List Tour box 
-.archive_ajax_result {
+.tf-archive-ajax-result  {
     display: flex;
     flex-wrap: wrap;
     margin: 0 -12px; 
 
-    .single-tour-wrap {
+    .tf-single-tour-wrap {
         margin: 12px 0;
 
         * {
             transition: all .3s ease-out;
         }
-        .single-tour-inner{
+        .tf-single-tour-inner{
             display: flex;
             background-color: $color_white;
             border-radius: 5px;
@@ -25,7 +25,7 @@
     } 
 }
 
-.tourfic-single-left {
+.tf-single-left {
     position: relative;
     height: 100%;
     width: 311px;
@@ -57,7 +57,7 @@
     }
 }
 
-.tourfic-single-right {
+.tf-single-right {
     padding: 15px 30px;
 
     .tf_property_block_main_row {
@@ -77,15 +77,15 @@
             color: $color_blue;
         }
     }
-    .tf-hotel__title-wrap {
+    .tf-tour-title-wrap {
         a {
             color: $color_black;
         }
-        .tourfic_hotel-title {
+        .tf-up-tour-title {
             font-size: 22px;
             line-height: 1.37;
         }
-        a:hover .tourfic_hotel-title {
+        a:hover .tf-up-tour-title {
             color: $color_blue;
         }
     }
@@ -136,21 +136,21 @@
     }
 }
 
-.archive_ajax_result.tours-grid {
-    .single-tour-wrap {
+.tf-archive-ajax-result.tours-grid {
+    .tf-single-tour-wrap {
         width: 50%;
         flex: 0 0 50%;
     }
-    .single-tour-inner {
+    .tf-single-tour-inner {
         flex-direction: row;
         flex-wrap: wrap;
         align-items: flex-start;
     }
-    .tourfic-single-left {
+    .tf-single-left {
         height: auto;
         width: 100%;
     }
-    .tourfic-single-right {
+    .tf-single-right {
         padding: 0;
         .tf_property_block_main_row {
             padding: 5px 30px 15px 30px;

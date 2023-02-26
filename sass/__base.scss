@@ -33,6 +33,7 @@ a:active {
 
 h1, h2, h3, h4, h5, h6 {
     font-weight: 500;
+    line-height: 1.4em;
 }
 
 h1 {
@@ -118,7 +119,7 @@ select {
 }
 .tf-grid {
     display: grid;
-    grid-template-columns: 65.66% 32.34%;
+    grid-template-columns: 69.66% 28.34%;
     grid-gap: 2%;
     max-width: 100%;
 }

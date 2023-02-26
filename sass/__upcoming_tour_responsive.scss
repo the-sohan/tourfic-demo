@@ -2,19 +2,18 @@
 @media (max-width:767px) {
     .tf-upcoming-tour-wrapper {
         .tf-upcoming-tour-heading-wrap {
-            margin-bottom: 25px;
+            margin-bottom: 15px;
         }
         .tf-upcoming-tour-box-wrap {
             flex-direction: column;
             margin: 0;
+
+            .tf-upcoming-tour-box-single {
+                margin: 10px 0px;
+            }
         }
     }
-    
-    
 }
-
-
-
 
 @media (min-width: 768px) and (max-width: 991px) { 
     .tf-upcoming-tour-wrapper {
@@ -22,11 +21,33 @@
         .tf-upcoming-tour-heading-wrap {
             margin-bottom: 38px;
         }
+        
         .tf-upcoming-tour-box-wrap {
+            margin: 0 -8px;
             
             .tf-upcoming-tour-box-single {
                 margin: 0 8px;
             }
+
+            .tf-upcoming-tour-box-img {
+                height: 190px;
+
+                .tf-upcoming-tour-room-price {
+                    padding: 10px 15px;
+                    font-size: 13px;
+
+                    .amount {
+                        font-size: 18px;
+                    }
+                }
+            }
+
+            .tf-upcoming-tour-box-desc{
+                .tf-up-tour-title {
+                    font-size: 18px;
+                }
+            } 
         }
     }
 }
+

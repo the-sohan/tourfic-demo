@@ -10,7 +10,7 @@ function listView() {
     element2.classList.add("active");
 
     
-    var element3 = document.querySelector(".archive_ajax_result");
+    var element3 = document.querySelector(".tf-archive-ajax-result");
     element3.classList.remove("tours-grid");
 }
 
@@ -21,7 +21,7 @@ function gridView() {
     var element2 = document.querySelector(".grid-view");
     element2.classList.add("active");
 
-    var element3 = document.querySelector(".archive_ajax_result");
+    var element3 = document.querySelector(".tf-archive-ajax-result");
     element3.classList.add("tours-grid");
 }
 
