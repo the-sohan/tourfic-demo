@@ -468,9 +468,15 @@ a.check-avaiblity-btn:hover {
         left: 0;
         bottom: 0;
         padding: 17px 22px; }
+    .th-upcoming-tour-wrapper .th-upcoming-tour-box-wrap .th-upcoming-tour-box-desc .tf-map-link i {
+      color: #0E3DD8; }
     .th-upcoming-tour-wrapper .th-upcoming-tour-box-wrap .th-upcoming-tour-box-desc .tourfic_hotel-title {
       font-size: 22px;
       margin-top: 10px; }
+      .th-upcoming-tour-wrapper .th-upcoming-tour-box-wrap .th-upcoming-tour-box-desc .tourfic_hotel-title :hover {
+        color: #0E3DD8; }
+    .th-upcoming-tour-wrapper .th-upcoming-tour-box-wrap .th-upcoming-tour-box-desc .tourfic_hotel-title:hover {
+      color: #0E3DD8; }
 
 .tf-tour-details-top {
   margin-bottom: 22px; }
@@ -579,7 +585,8 @@ a.check-avaiblity-btn:hover {
   font-weight: 600;
   background-color: transparent;
   display: flex;
-  align-items: center; }
+  align-items: center;
+  color: #060D1C; }
   .tf-tour-itinerary-content-wrap .tf-accordion .tf-accordion-icon i {
     font-size: 8px;
     border: 1px solid #0E3DD8;
@@ -608,3 +615,17 @@ a.check-avaiblity-btn:hover {
   max-height: 0;
   overflow: hidden;
   transition: max-height 0.5s ease-out; }
+  .tf-tour-itinerary-content-wrap .tf-panel .tf-panel-inner {
+    margin-bottom: 10px;
+    margin-top: 18px; }
+  .tf-tour-itinerary-content-wrap .tf-panel .tf-panel-img {
+    flex-basis: 120px;
+    flex-grow: 0;
+    flex-shrink: 0;
+    margin-right: 18px; }
+  .tf-tour-itinerary-content-wrap .tf-panel .tf-panel-bottom-info-list li {
+    display: inline-block;
+    margin-right: 25px;
+    color: #060D1C; }
+  .tf-tour-itinerary-content-wrap .tf-panel .tf-panel-bottom-info-list .info-meta-left-icon {
+    margin-right: 10px; }
