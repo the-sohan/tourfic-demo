@@ -16,7 +16,8 @@ ul {
 
 a {
   transition: .3s;
-  text-decoration: none; }
+  text-decoration: none;
+  color: inherit; }
 
 a:active {
   color: inherit; }
@@ -105,8 +106,13 @@ select {
 
 .th-grid {
   display: grid;
-  grid-template-columns: 66.66% 33.34%;
-  grid-gap: 25px; }
+  grid-template-columns: 65.66% 32.34%;
+  grid-gap: 2%;
+  max-width: 100%; }
+
+@media (min-width: 768px) and (max-width: 991px) {
+  .tf-container {
+    padding: 0 35px; } }
 
 body {
   background-color: #EBF0F4;
@@ -262,25 +268,28 @@ a.grid-view.active, a.list-view.active {
   .archive_ajax_result.tours-grid .tourfic-single-right .th-roomNameBottom {
     padding: 26px 30px 15px 30px; }
 
+@media (min-width: 768px) and (max-width: 991px) {
+  .archive_ajax_result.tours-grid .single-tour-wrap {
+    flex: 100%;
+    margin: -12px 0; } }
+
 ul.th-action-pagination-number-box li {
   display: inline-block; }
-
-ul.th-action-pagination-number-box li a {
-  display: inline-block;
-  background-color: #ffffff;
-  padding: 14px 19px;
-  font-size: 14px;
-  line-height: 17px;
-  font-weight: 700;
-  border-radius: 5px;
-  margin-right: 5px; }
+  ul.th-action-pagination-number-box li a {
+    display: inline-block;
+    background-color: #ffffff;
+    padding: 14px 19px;
+    font-size: 14px;
+    line-height: 17px;
+    font-weight: 700;
+    border-radius: 5px;
+    margin-right: 5px; }
+  ul.th-action-pagination-number-box li a:hover {
+    background-color: #0E3DD8;
+    color: #ffffff; }
 
 .th-action-pagination {
   margin-top: 30px; }
-
-ul.th-action-pagination-number-box li a:hover {
-  background-color: #0E3DD8;
-  color: #ffffff; }
 
 .tf-room-availablity-wrap {
   background-color: #ffffff;
@@ -308,7 +317,7 @@ ul.th-action-pagination-number-box li a:hover {
   align-items: center;
   justify-items: center; }
 
-.tf_form-inner input[type=text] {
+.tf_form-inner input[type=text], .tf_form-inner input[type=date], .tf_form-inner select {
   width: 100%;
   background: transparent;
   border: 0;
@@ -317,13 +326,18 @@ ul.th-action-pagination-number-box li a:hover {
   font-size: inherit;
   outline: none; }
 
-.tf_form-inner select {
-  width: 100%;
-  background: transparent;
-  border: 0;
-  box-shadow: none;
-  height: 45px;
-  font-size: inherit; }
+.tf-hotel-side-booking .tf_booking-dates .tf_form-inner {
+  grid-template-columns: 100%; }
+
+.tf_booking-dates input[type="date"] {
+  background-color: #F3F7FA;
+  border-radius: 5px;
+  display: flex;
+  flex-flow: row-reverse;
+  padding: 8px;
+  height: auto;
+  gap: 10px;
+  padding-left: 12px; }
 
 a.check-avaiblity-btn {
   color: #ffffff;

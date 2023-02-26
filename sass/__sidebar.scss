@@ -32,23 +32,31 @@
         justify-items: center;
     }
 
-    .tf_form-inner input[type=text] {
-        width: 100%;
-        background: transparent;
-        border: 0;
-        box-shadow: none;
-        height: 45px;
-        font-size: inherit;
-        outline: none;
+    .tf_form-inner {
+        input[type=text], input[type=date], select {
+            width: 100%;
+            background: transparent;
+            border: 0;
+            box-shadow: none;
+            height: 45px;
+            font-size: inherit;
+            outline: none;
+        }
     }
 
-    .tf_form-inner select {
-        width: 100%;
-        background: transparent;
-        border: 0;
-        box-shadow: none;
-        height: 45px;
-        font-size: inherit;
+    .tf-hotel-side-booking .tf_booking-dates .tf_form-inner {
+        grid-template-columns: 100%;
+    }
+
+    .tf_booking-dates input[type="date"] {
+        background-color: #F3F7FA;
+        border-radius: 5px;
+        display: flex;
+        flex-flow: row-reverse;
+        padding: 8px;
+        height: auto;
+        gap: 10px;
+        padding-left: 12px;
     }
 
     a.check-avaiblity-btn {
