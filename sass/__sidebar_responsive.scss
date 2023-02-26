@@ -1,47 +1,75 @@
+@media (max-width:767px) {
+    .tf-sidebar{
+        margin-top: 30px;
+    }
+    .tf-room-availablity-wrap {
+        padding: 15px;
+    }
+}
 
 @media (min-width: 768px) and (max-width: 991px) { 
     // Sidebar: Room Availablity Form
     .tf-room-availablity-wrap {
         padding: 20px;
+
+        .tf_form-inner {
+            input[type=text], input[type=date], select {
+                height: 36px;
+            }
+        }
+
+        .tf_booking-widget > div {
+            margin-bottom: 10px;
+            padding-left: 0;
+        }
+
+        .tf_booking-widget .tf_form-row .tf_button {
+            padding: 7px;
+            font-size: 14px;
+        }
     }
 
-    .th-room-related-inner {
+    .tf-room-related-inner {
         padding: 15px 20px;
         margin-top: 15px;
 
-        .th-room-related-heading h3 {
+        .tf-room-related-heading h3 {
             font-size: 20px;
             padding-bottom: 15px;
             margin-bottom: 20px;
         }
-        .single-th-room-related-box-wrap {
+        .single-tf-room-related-box-wrap {
             padding-bottom: 14px;
             margin-bottom: 20px;
         }
+        .single-tf-room-related-box-wrap:last-child {
+            margin-bottom: 0;
+        }
 
-        .th-room-related-box {
+        .tf-room-related-box {
             flex-direction: column;
 
-            .th-room-related-box-img, .th-room-related-box-content {
+            .tf-room-related-box-img, .tf-room-related-box-content {
                 width: 100%;
                 margin: 0;
             }
-            .th-room-related-box-heading h4 {
+            .tf-room-related-box-heading h4 {
                 font-size: 16px;
                 margin-bottom: 5px;
             }
         }
     }
 
-    .th-book-now-ad-wrap {
-        .th-book-now-ad-inner {
-            padding: 30px;
+    .tf-book-now-ad-wrap {
+        margin-top: 18px;
+        .tf-book-now-ad-inner {
+            padding: 28px;
         }
-        .th-book-now-title h4 {
+        .tf-book-now-title h4 {
             font-size: 30px;
             margin-bottom: 18px;
         }
-        .th-book-now-desc {
+        .tf-book-now-desc {
             margin-bottom: 10px;
         }
     }

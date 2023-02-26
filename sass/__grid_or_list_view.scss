@@ -15,14 +15,13 @@
             background-color: $color_white;
             border-radius: 5px;
             overflow: hidden;
-            clear: both;
+            clear: botf;
             box-sizing: border-box;
             height: 100%;
             max-width: 100%;
             margin: 12px 12px;
             align-items: center;
         }
-
     } 
 }
 
@@ -45,7 +44,7 @@
         height: 100%;
         width: 100%;
     }
-    span.th-tour-discount {
+    span.tf-tour-discount {
         position: absolute;
         top: 20px;
         left: 20px;
@@ -64,7 +63,7 @@
     .tf_property_block_main_row {
         padding-bottom: 15px;
     }
-    .th_rooms_table_block {
+    .tf_rooms_table_block {
         padding-bottom: 20px;
     }
     .tf-map-link {
@@ -84,7 +83,7 @@
         }
         .tourfic_hotel-title {
             font-size: 22px;
-            line-height: 30px;
+            line-height: 1.37;
         }
         a:hover .tourfic_hotel-title {
             color: $color_blue;
@@ -106,7 +105,7 @@
     } 
 }
 
-.th-roomNameBottom {
+.tf-roomNameBottom {
     display: flex;
     justify-content: space-between;
     border-top: 1px solid $color_border;
@@ -156,10 +155,10 @@
         .tf_property_block_main_row {
             padding: 5px 30px 15px 30px;
         }
-        .th_rooms_table_block {
+        .tf_rooms_table_block {
             padding: 0px 30px 20px 30px;
         }
-        .th-roomNameBottom {
+        .tf-roomNameBottom {
             padding: 26px 30px 15px 30px;
         }
     }

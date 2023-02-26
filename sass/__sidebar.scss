@@ -38,7 +38,6 @@
                 border: 0;
                 box-shadow: none;
                 height: 45px;
-                font-size: inherit;
                 outline: none;
             }
         }
@@ -53,7 +52,6 @@
             display: flex;
             flex-flow: row-reverse;
             padding: 8px;
-            height: auto;
             gap: 10px;
             padding-left: 12px;
         }
@@ -85,66 +83,66 @@
     }
 }
     // Sidebar: Related Room Post
-    .th-room-related-inner {
+    .tf-room-related-inner {
         background-color: $color_white;
         border-radius: 5px;
         margin-top: 24px;
         padding: 20px 25px;
     }
 
-    .th-room-related-heading h3 {
+    .tf-room-related-heading h3 {
         font-size: 22px;
         border-bottom: 1px solid $color_border;
         padding-bottom: 15px;
         margin-bottom: 25px;
     }
 
-    .th-room-related-box {
+    .tf-room-related-box {
         display: flex;
     }
 
-    .th-room-related-box-img {
+    .tf-room-related-box-img {
         width: 33%;
     }
 
-    .th-room-related-box-content {
+    .tf-room-related-box-content {
         width: 67%;
         margin-left: 12px;
     }
 
-    .th-room-related-box-info {
+    .tf-room-related-box-info {
         display: flex;
         justify-content: space-between;
     }
 
-    .th-room-related-box-heading h4 {
+    .tf-room-related-box-heading h4 {
         font-size: 18px;
         margin-bottom: 10px;
     }
 
-    .single-th-room-related-box-wrap:hover .th-room-related-box-heading h4 {
+    .single-tf-room-related-box-wrap:hover .tf-room-related-box-heading h4 {
         color: $color_blue;
     }
 
-    .single-th-room-related-box-wrap {
+    .single-tf-room-related-box-wrap {
         border-bottom: 1px solid $color_border;
         padding-bottom: 17px;
         margin-bottom: 25px;
         display: block;
     }
 
-    .single-th-room-related-box-wrap:last-child {
+    .single-tf-room-related-box-wrap:last-child {
         margin-bottom: 0;
         padding-bottom: 0;
         border: 0;
     }
-    .th-room-related-review span {
+    .tf-room-related-review span {
         margin-right: 5px;
         color: #EC991D;
     }
 
     /* Sidebar: Ad Wrap CSS */
-    .th-book-now-ad-wrap {
+    .tf-book-now-ad-wrap {
         background: url("../img/ad-bg.jpg") no-repeat left top;
         background-size: cover;
         margin-top: 24px;
@@ -152,11 +150,11 @@
         min-height: 300px;
     }
 
-    .th-book-now-ad-inner {
+    .tf-book-now-ad-inner {
         padding: 42px;
     }
 
-    .th-book-now-sub-title h6 {
+    .tf-book-now-sub-title h6 {
         font-size: 14px;
         letter-spacing: 1px;
         text-transform: uppercase;
@@ -164,17 +162,17 @@
         margin-bottom: 15px;
     }
 
-    .th-book-now-title h4 {
+    .tf-book-now-title h4 {
         font-size: 36px;
         margin-bottom: 18px;
     }
 
-    .th-book-now-desc {
+    .tf-book-now-desc {
         color: $color_black;
         margin-bottom: 20px;
     }
 
-    .th-book-now-btn a {
+    .tf-book-now-btn a {
         color: $color_blue;
         font-weight: 500;
     }
