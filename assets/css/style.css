@@ -753,8 +753,15 @@ ul.tf-action-pagination-number-box li {
       margin-bottom: 10px; } }
 
 /* Upcoming Tour CSS */
-.tf-upcoming-tour-wrapper .tf-upcoming-tour-heading-wrap {
-  margin-bottom: 38px; }
+@media (max-width: 767px) {
+  .tf-upcoming-tour-wrapper .tf-upcoming-tour-heading-wrap {
+    margin-bottom: 25px; }
+  .tf-upcoming-tour-wrapper .tf-upcoming-tour-box-wrap {
+    flex-direction: column;
+    margin: 0; } }
 
-.tf-upcoming-tour-wrapper .tf-upcoming-tour-box-wrap .tf-upcoming-tour-box-single {
-  margin: 0 8px; }
+@media (min-width: 768px) and (max-width: 991px) {
+  .tf-upcoming-tour-wrapper .tf-upcoming-tour-heading-wrap {
+    margin-bottom: 38px; }
+  .tf-upcoming-tour-wrapper .tf-upcoming-tour-box-wrap .tf-upcoming-tour-box-single {
+    margin: 0 8px; } }
