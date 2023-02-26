@@ -468,6 +468,9 @@ a.check-avaiblity-btn:hover {
         left: 0;
         bottom: 0;
         padding: 17px 22px; }
+    .th-upcoming-tour-wrapper .th-upcoming-tour-box-wrap .th-upcoming-tour-box-desc .tourfic_hotel-title {
+      font-size: 22px;
+      margin-top: 10px; }
 
 .tf-tour-details-top {
   margin-bottom: 22px; }
