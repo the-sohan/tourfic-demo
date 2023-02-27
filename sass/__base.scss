@@ -33,7 +33,6 @@ a:active {
 
 h1, h2, h3, h4, h5, h6 {
     font-weight: 500;
-    line-height: 1.4em;
 }
 
 h1 {
@@ -48,7 +47,6 @@ h3 {
 h4 {
     font-size: 30px;
 }
-
 h5 {
     font-size: 24px;
 }
@@ -94,7 +92,7 @@ select {
 .tf-jcsb {
     justify-content: space-between;
 }
-.tf-aim {
+.tf-align-center {
     align-items: center;
 }
 .tf-f-w-100 > *{
@@ -106,6 +104,12 @@ select {
     border-radius: 5px;
     padding: 20px 30px;
 }
+.tf-mb-30 {
+    margin-bottom: 30px;
+}
+.tf-mb-40 {
+    margin-bottom: 40px;
+}
 .tf-mb-70 {
     margin-bottom: 70px;
 }
@@ -115,11 +119,11 @@ select {
 .tf-container {
     margin: 0 auto;
     padding: 0 15px;
-    max-width: 1220px;
+    max-width: 1250px;
 }
 .tf-grid {
     display: grid;
-    grid-template-columns: 69.66% 28.34%;
-    grid-gap: 2%;
+    grid-template-columns: 65.984% 31.968%;
+    grid-gap: 25px;
     max-width: 100%;
 }

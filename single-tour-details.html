@@ -4,9 +4,14 @@
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <!-- FONTAWESOME CSS -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.1/css/all.min.css">
 
+    <!-- FACUBOX CSS -->
+    <link rel="stylesheet" href="assets/css/jquery.fancybox.min.css">
+
+    <!-- STYLE CSS -->
     <link rel="stylesheet" href="assets/css/style.css">
 
     <title>Single Tour Details - Tourfic Demo</title>
@@ -15,7 +20,7 @@
 
     <div class="tf-main-wrapper">
         <div class="tf-container">
-            <div class="tf-tour-details-top tf-d-flex tf-jcsb">
+            <div class="tf-tour-details-top tf-d-flex tf-jcsb tf-align-center">
                 <div class="tf-single-tour-details-top-left">
                     <div class="tf-single-tour-details-top-heading-box">
                         <h3 class="tf-single-tour-details-top-heading">Classic Bangkok Mini Adventure</h3>
@@ -33,11 +38,11 @@
                 </div>
                 <div class="tf-single-tour-details-top-right">
                     <div class="tf-single-tour-details-top-icon-wrap tf-d-flex">
-                        <div class="tf-wishlist">
-                            <span class="single-tour-wish-bt"><i class="fa-regular fa-heart"></i></span> 
+                        <div class="tf-top-icon-btn">
+                            <a href="" class="single-tour-wish-btn"><i class="fa-regular fa-heart"></i></a> 
                         </div>
-                        <div class="tf-social-share"> 
-                            <span class="single-tour-wish-bt"><i class="fa-solid fa-share-nodes"></i></span> 
+                        <div class="tf-top-icon-btn"> 
+                            <a href="" class="single-tour-social-btn"><i class="fa-solid fa-share-nodes"></i></a> 
                         </div>
 
                     </div>
@@ -63,18 +68,30 @@
                                 <div id="tour-details-img-4" class="tf-tour-details-tab-content" style="display: none;">
                                     <img src="./assets/img/tour-details-img-4-min.jpg" alt="">
                                 </div>
+                                
                             </div>
                             <div class="tf-tour-details-img-tab">
                                 <span class="tf-tour-details-img-tab-links active" id="defaultOpen" onclick="openImgTabContent(event, 'tour-details-img-1')"><img src="./assets/img/tour-details-img-tab-1-min.jpg" alt=""></span>
                                 <span class="tf-tour-details-img-tab-links" onclick="openImgTabContent(event, 'tour-details-img-2')"><img src="./assets/img/tour-details-img-tab-2-min.jpg" alt=""></span>
                                 <span class="tf-tour-details-img-tab-links" onclick="openImgTabContent(event, 'tour-details-img-3')"><img src="./assets/img/tour-details-img-tab-3-min.jpg" alt=""></span>
                                 <span class="tf-tour-details-img-tab-links" onclick="openImgTabContent(event, 'tour-details-img-4')"><img src="./assets/img/tour-details-img-tab-4-min.jpg" alt=""></span>
-                                <span class="tf-tour-details-img-see-more"><a href=""></a><img src="./assets/img/tour-details-img-tab-4-min.jpg" alt=""></span>
+                                <span class="tf-tour-details-img-see-more"><a href="" data-fancybox="tour-gallery"  data-src="./assets/img/tour-details-img-1-min.jpg">See More <i class="fa-solid fa-arrow-right"></i></a><img src="./assets/img/tour-details-img-tab-4-min.jpg" alt=""></span>
+                            </div>
+                        </div>
+
+                        <div class="tf-tour-details-poppup-icon tf-d-flex">
+                            <div class="tf-tour-details-icon tf-tour-gallery" data-fancybox="tour-gallery"  data-src="./assets/img/tour-details-img-2-min.jpg">
+                                <img src="./assets/img/gallery.svg" alt=""> Gallery 
+                                <a data-fancybox="tour-gallery" href="./assets/img/tour-details-img-3-min.jpg" style="display:none;"></a>
+                                <a data-fancybox="tour-gallery" href="./assets/img/tour-details-img-4-min.jpg" style="display:none;"></a>
+                            </div>
+                            <div class="tf-tour-details-icon tf-tour-video" data-fancybox="tour-video" href="https://youtu.be/dBeVPsZoRdo">
+                                <img src="./assets/img/video.svg" alt=""> Video
                             </div>
                         </div>
                     </div>
                     <div class="tf-tour-info-wrap">
-                        <div class="tf-tour-info-box tf-b-s tf-d-flex tf-jcsb tf-aim">
+                        <div class="tf-tour-info-box tf-b-s tf-d-flex tf-jcsb tf-align-center">
                             <div class="tf-tour-info-left">
                                 <ul class="tf-tour-info-meta-list">
                                     <li><span class="info-meta-left-icon"><img src="assets/img/tour-details-info-icon-1.svg" alt=""></span>4 days</li>
@@ -84,21 +101,21 @@
                             </div>
                             <div class="tf-tour-info-middle">
                                 <ul class="tf-tour-price-tab"> 
-                                    <li id="adult"class="current"><span class="tf-tour-price-tab-icon"><i class="fa-solid fa-user"></i></span> Adult</li>
-                                    <li id="child"><span class="tf-tour-price-tab-icon"><i class="fa-solid fa-child"></i></span> Child</li>
-                                    <li id="infant"><span class="tf-tour-price-tab-icon"><i class="fa-solid fa-baby"></i></span> Infant</li> 
+                                    <li onclick="showTourPrice(event, 'adult')" class="tf-tour-price-tab-li"><span class="info-meta-left-icon" class="active"><span class="tf-tour-price-tab-icon"><i class="fa-solid fa-user"></i></span> Adult</li>
+                                    <li onclick="showTourPrice(event, 'child')" class="tf-tour-price-tab-li"><span class="info-meta-left-icon" ><span class="tf-tour-price-tab-icon"><i class="fa-solid fa-child"></i></span> Child</li>
+                                    <li onclick="showTourPrice(event, 'infant')" class="tf-tour-price-tab-li"><span class="info-meta-left-icon" ><span class="tf-tour-price-tab-icon"><i class="fa-solid fa-baby"></i></span> Infant</li> 
                                 </ul>
                             </div>
                             <div class="tf-tour-info-right">
                                 <div class="tf-tour-pricing"> 
                                     From,
-                                    <div class="tf-price adult-price "> 
+                                    <div class="tf-price adult-price" id="adult" style="display: block;"> 
                                         $634.00
                                     </div> 
-                                    <div class="tf-price child-price tf-d-n"> 
+                                    <div class="tf-price child-price" id="child" style="display: none;"> 
                                         $350.00
                                     </div> 
-                                    <div class="tf-price infant-price tf-d-n"> 
+                                    <div class="tf-price infant-price" id="infant" style="display: none ;"> 
                                         $100.00
                                     </div> 
                                     <span class="color_black">Per Person</span>
@@ -205,7 +222,7 @@
                         </div>
                     </div>
 
-                    <div class="tf-tour-itinerary-content-wrap  tf-mb-70">
+                    <div class="tf-tour-itinerary-content-wrap tf-mb-70">
                         <div class="tf-tour-itinerary-heading">
                             <h4>Travel Itinerary</h4>
                         </div>
@@ -272,6 +289,35 @@
                             </div>  
                         </div>
                     </div>
+
+                    <div class="tf-download-now-content-wrap tf-mb-70">
+                        <div class="tf-download-now-content-inner tf-b-s tf-d-flex tf-jcsb tf-align-center">
+                            <div class="tf-download-content-left">
+                                <div class="tf-download-content-left-heading">
+                                    <h6>Want to read it later?</h6>
+                                </div>
+                                <div class="tf-download-content-left-desc">
+                                    Download this tour's PDF brochure and start your planning offline.
+                                </div>
+                            </div>
+                            <div class="tf-download-content-right">
+                                 <div class="tf-download-btn">
+                                    <a href="#">Download Now <span><img src="./assets/img/download-icon.svg" alt=""></span></a>
+                                 </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="tf-tour-map-wrapper tf-mb-70">
+                        <div class="tf-tour-map-heading tf-mb-30">
+                            <h4>Maps</h4>
+                        </div>
+                        <div class="tf-tour-map">
+                            <div class="tf-map-content-wrapper">
+                                <iframe src="https://maps.google.com/maps?q=Kathmandu, Bagmati Pradesh, Nepal&amp;output=embed" width="100%" height="500" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                            </div>
+                        </div>
+                    </div>
                 </div>
                 <div class="tf-sidebar">
                     Sidebar
@@ -279,7 +325,9 @@
             </div>
         </div>
     </div>
-
+    <script src="assets/js/jquery.validate.min.js"></script>
+    <script src="assets/js/jquery.fancybox.min.js"></script>
+    <script src="assets/js/custom-jquery.js"></script>
     <script src="assets/js/main.js"></script>
 </body>
 </html>

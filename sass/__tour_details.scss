@@ -1,15 +1,115 @@
 // Tour Details Top
 .tf-tour-details-top {
-    margin-bottom: 22px;
+    margin-bottom: 35px;
 
     .tf-single-tour-details-top-heading-box {
-        margin-bottom: 15px;
+        margin-bottom: 5px;
+    }
+
+    .tf-map-link i {
+        color: $color_blue;
     }
 
     .tf-single-tour-details-top-icon-wrap {
         gap: 10px;
+
+        .tf-top-icon-btn {
+            height: 50px;
+            width: 50px;
+            background-color: #fff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border-radius: 50%;
+
+            a {
+                display: block;
+                padding: 15px;
+            }
+        }
     }
 }
+
+// Tour Gallery Wrap
+.tf-tour-details-gallery-wrap {
+    position: relative;
+
+    .tf-tour-details-gallery-box {
+        img {
+            border-radius: 5px;
+        }
+        .tf-tour-details-tab-content img {
+            width: 100%
+        }
+        .tf-tour-details-img-tab {
+            display: flex;
+            justify-content: space-between;
+
+            span {
+                height: 110px;
+                overflow: hidden;
+                cursor: pointer;
+            }
+        }
+        .tf-tour-details-img-see-more {
+            position: relative;
+            text-align: center;
+            overflow: hidden;
+            border-radius: 5px;
+            a {
+                position: absolute;
+                display: block;
+                width: 100%;
+                color: #fff;
+                font-weight: 500;
+                z-index: 10;
+                padding: 42px 0;
+            }
+            img {
+                z-index: 1;
+            }
+        }
+
+        .tf-tour-details-img-see-more:after {
+            width: 100%;
+            height: 100%;
+            position: absolute;
+            top: 0;
+            left: 0;
+            background-color: #000000b7;
+            content: "";
+            z-index: 9;
+        }
+    }
+
+    .tf-tour-details-poppup-icon {
+        gap: 5px;
+        position: absolute;
+        top: 25px;
+        right: 25px;
+    }
+
+    .tf-tour-details-icon {
+        background-color: #fff;
+        padding: 4px 12px;
+        cursor: pointer;
+        font-size: 13px;
+        color: #000;
+        text-transform: uppercase;
+        line-height: 1.616;
+        border-radius: 5px;
+        font-weight: 500;
+
+        img {
+            margin-right: 2px;
+        }
+    }
+    
+}
+
+
+
+
 
 
 // Tour details content
@@ -59,7 +159,7 @@
                 margin-bottom: 2px;
             }
         }
-        ul.tf-tour-price-tab li.current {
+        ul.tf-tour-price-tab li.active {
             background-color: $color_off_white;
         }
     }
@@ -112,14 +212,11 @@
         margin-right: 40px;
         width: 51px;
     }
-    .tf-tour-highlights-content {
-        
-
-        
-    }
+ 
 }
+
 .tf-list-item {
-    margin-top: 21px;
+    margin-top: 20px;
 
     li {
         margin: 2px 0px ;
@@ -133,8 +230,13 @@
 
 .tf-tour-inc-exc-inner {
     gap: 24px;
+
+    .tf-inculde-section {
+        padding: 30px;
+    }
 }
 
+// Travel Itinerary accondion section
 .tf-tour-itinerary-content-wrap {
     .tf-tour-itinerary-inner {
         padding: 10px 30px;
@@ -160,7 +262,6 @@
         align-items: center;
         color: $color_black;
         
-
         .tf-accordion-icon i{
             font-size: 8px;
             border: 1px solid $color_blue;
@@ -169,10 +270,12 @@
             color: transparent;
             display: block;
         }
+
         .accordion-btn-text {
             margin-left: 15px;
             margin-right: 6px;
             color: $color_blue;
+            font-weight: 500;
         }
 
     }
@@ -193,13 +296,12 @@
     }
       
     .tf-panel {
-        padding: 0 18px;
+        padding: 0px 18px 0px 35px;
         background-color: white;
         max-height: 0;
         overflow: hidden;
         transition: max-height 0.5s ease-out;
         
-
         .tf-panel-inner {
             margin-bottom: 10px;
             margin-top: 18px;
@@ -225,6 +327,32 @@
     }
 }
 
+// Download now btn section
+.tf-download-now-content-inner {
+    background-color: $color_blue;
+    color: #fff;
+
+    .tf-download-content-left-heading {
+        
+        h6 {
+            color: #fff;
+            font-weight: 600;
+            margin-bottom: 2px;
+            margin-top: 1px;
+        }
+    }
+
+    .tf-download-btn {
+        a {
+            background-color: #fff;
+            color: $color_blue;
+            font-weight: 500;
+            border-radius: 5px;
+            padding: 9px 23px;
+            display: inline-block;
+        }
+    }
+}
 
 
 
