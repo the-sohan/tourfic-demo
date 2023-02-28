@@ -102,6 +102,45 @@ for (i = 0; i < acc.length; i++) {
       panel.style.display = "none";
     } else {
       panel.style.display = "block";
+      panel.classList.toggle("active");
     }
   });
+}
+
+//  ====================== Tour Details FAQ Accordion 2 ======================
+var accItem = document.getElementsByClassName('accordionItem');
+var accHD = document.getElementsByClassName('accordionItemHeading');
+for (i = 0; i < accHD.length; i++) {
+    accHD[i].addEventListener('click', toggleItem, false);
+}
+function toggleItem() {
+    var itemClass = this.parentNode.className;
+    for (i = 0; i < accItem.length; i++) {
+        accItem[i].className = 'accordionItem close';
+    }
+    if (itemClass == 'accordionItem close') {
+        this.parentNode.className = 'accordionItem open';
+    }
+}
+
+//  ====================== Average Guest Reviews Progress Bar ======================
+function progbar (instance) {
+  // (A) WRAPPER CSS 
+  instance.classList.add("tf-prog-wrap");
+  
+  // (B) CREATE PROGRESS BAR
+  instance.innerHTML =
+    `<div class="tf-prog-bar"></div>
+     <div class="tf-prog-percent">0%</div>`;
+  instance.hbar = instance.querySelector(".tf-prog-bar");
+  instance.hpercent = instance.querySelector(".tf-prog-percent");
+  
+  // (C) SET PROGRESS
+  instance.set = percent => {
+    instance.hbar.style.width = percent + "%";
+    instance.hpercent.innerHTML = percent + "%";
+  };
+  
+  // (D) RETURN RESULT
+  return instance;
 }
